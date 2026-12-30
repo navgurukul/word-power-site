@@ -1,0 +1,41 @@
+word,level,topic,group,pos,emoji,definition,example1,example2,alt,hinglish,hi,mr,gu
+new,1,0,describe,adjective,🆕,just made or bought,I have a {new} bag.,Papa buys a {new} phone.,,naya,नया,"नवीन, नवा",નવું
+old,1,2,describe,adjective,👴,having lived or been there for many years,My grandpa is very {old}.,The {old} lady sits outside.,,boodha,बूढ़ा,म्हातारा,"ઘરડું, વૃદ્ધ"
+big,1,0,describe,adjective,🐘,large; not small,We live in a {big} house.,An elephant is very {big}.,,bada,बड़ा,मोठा,મોટું
+air,1,8,nature,noun,💨,what we breathe in and out,The {air} is fresh in the village.,Plants need {air} and water.,,hawa,हवा,हवा,હવા
+cut,1,1,food,verb,✂️,to make something into pieces with a knife or scissors,Mummy {cuts} the onions.,Please {cut} the cake now.,,kaatna,काटना,कापणे,કાપવું
+eat,1,1,food,verb,🍛,to put food in your mouth,We {eat} rice and dal.,The baby {eats} a banana.,,khaana,खाना,खाणे,ખાવું
+key,1,1,home,noun,🔑,a small metal thing that opens a lock,I cannot find my {key}.,Mother keeps the {keys} in her bag.,,chaabi,चाबी,"किल्ली, चावी",ચાવી
+cup,1,1,home,noun,☕,a small round thing to drink from,I drink tea in a {cup}.,Please wash the {cups}.,,"cup, pyaala","कप, प्याला",कप,"કપ, પ્યાલો"
+land,2,9,places,verb,🛬,to come down from the air,Our plane will {land} in Delhi soon.,The bird {landed} on the wall.,,utarna,उतरना,उतरणे,ઊતરવું
+happen,2,0,time,verb,❗,to take place,What {happened} at school today?,Accidents {happen} on wet roads.,,"hona, ghatna","होना, घटना",घडणे,"બનવું, થવું"
+press,2,0,actions,verb,👆,to push something with your finger,Please {press} the lift button.,Just {press} this switch for the fan.,,dabaana,दबाना,दाबणे,દબાવવું
+serious,2,3,character,adjective,😐,not joking or laughing,Papa looks {serious} today.,Please be {serious} in class.,,gambhir,गंभीर,गंभीर,ગંભીર
+race,2,0,fun,noun,🏃,a contest to see who is fastest,She came first in the {race}.,The {race} starts at ten.,,daud,दौड़,शर्यत,"દોડ, રેસ"
+crazy,2,3,character,adjective,🤯,very strange or not sensible,It is {crazy} to ride a bike without a helmet.,What a {crazy} idea!,,"paagal, ajeeb","पागल, अजीब","वेडा, विचित्र","ગાંડું, વિચિત્ર"
+army,2,7,society,noun,🎖️,the soldiers of a country,My uncle is in the {army}.,The {army} helped people during the flood.,,"sena, fauj","सेना, फ़ौज","सैन्य, लष्कर","સેના, લશ્કર"
+normal,2,0,describe,adjective,🆗,usual; like most others,It is a {normal} day at school.,His temperature is {normal} now.,,"saamaanya, aam","सामान्य, आम","सामान्य, नेहमीचा","સામાન્ય, રોજનું"
+population,3,7,society,noun,👥,the number of people living in a place,India has the largest {population} in the world.,The {population} of our town has doubled in ten years.,,"jansankhya, aabaadi","जनसंख्या, आबादी",लोकसंख्या,વસ્તી
+positive,3,6,describe,adjective,👍,"showing approval, agreement or hope",The new film got {positive} reviews.,We received a {positive} reply from the college.,,"sakaaraatmak, achchha","सकारात्मक, अच्छा","सकारात्मक, अनुकूल","સકારાત્મક, હકારાત્મક"
+wide,3,0,describe,adjective,🛣️,large from one side to the other,The new highway is very {wide} and smooth.,The river is too {wide} to swim across.,,chauda,चौड़ा,रुंद,પહોળું
+insurance,3,5,money,noun,🛡️,an arrangement where you pay to be protected against loss,Every car on the road must have {insurance}.,My father bought health {insurance} for the whole family.,,beema,बीमा,विमा,વીમો
+imagine,3,3,mind,verb,🌈,to make a picture of something in your mind,Can you {imagine} a world without phones?,I never {imagined} I would live in a city.,,kalpana karna,कल्पना करना,कल्पना करणे,કલ્પના કરવી
+grand,3,2,describe,adjective,🏰,very big and impressive,They had a {grand} wedding with a thousand guests.,The new railway station is really {grand}.,,"shaandaar, bhavya","शानदार, भव्य","भव्य, शानदार","ભવ્ય, શાનદાર"
+advice,3,0,talk,noun,💡,an opinion about what someone should do,Can I give you some {advice}?,My teacher's {advice} helped me a lot.,,salaah,सलाह,सल्ला,સલાહ
+theory,3,7,mind,noun,🧠,an idea that tries to explain why something happens,Einstein's {theory} changed how we see time and space.,His {theory} about the missing money turned out to be wrong.,,siddhaant,सिद्धांत,सिद्धांत,સિદ્ધાંત
+expand,4,5,work,verb,↔️,"to become bigger, or to make something bigger, such as a business",My uncle wants to {expand} his shop next year.,The bakery {expanded} and opened two more branches.,,"badhaana, vistaar karna","बढ़ाना, विस्तार करना","वाढवणे, विस्तार करणे","વિસ્તારવું, વધારવું"
+painful,4,1,body,adjective,😖,causing a feeling of hurt in your body,The injection was less {painful} than I expected.,A toothache can be very {painful} at night.,,"dardnaak, dard bhara","दर्दनाक, दर्द भरा","वेदनादायक, दुखरा","પીડાદાયક, દુખાવાવાળું"
+wisdom,4,3,mind,noun,🦉,good judgement that comes from knowledge and experience,My grandmother's {wisdom} helps the whole family in tough times.,There is a lot of {wisdom} in old Hindi proverbs.,,"samajhdaari, buddhimaani","समझदारी, बुद्धिमानी",शहाणपण,"ડહાપણ, સમજદારી"
+eligible,4,4,school,adjective,🎟️,allowed to do or get something because of rules,You are {eligible} for the scholarship if you score above eighty-five.,Only people aged eighteen or above are {eligible} to vote.,,"paatra, yogya","पात्र, योग्य",पात्र,"પાત્ર, લાયક"
+dispute,4,6,society,noun,⚔️,a serious disagreement between people or groups,The brothers had a {dispute} over the family land.,The court will settle the water {dispute} soon.,,"jhagda, takraar","झगड़ा, तकरार","तंटा, वाद","તકરાર, ઝઘડો"
+venue,4,2,places,noun,📍,the place where an event happens,The {venue} for the reception is a big hotel lawn.,They changed the match {venue} because of the rain.,,"aayojan ki jagah, sthal","आयोजन की जगह, स्थल","ठिकाण, कार्यक्रमाचे स्थळ","સ્થળ, કાર્યક્રમનું સ્થળ"
+neutral,4,6,character,adjective,⚪,not supporting either side in an argument,A good teacher stays {neutral} when students argue.,Please keep a {neutral} tone in your report.,,"tatasth, nishpaksh","तटस्थ, निष्पक्ष","तटस्थ, निःपक्ष",તટસ્થ
+pension,4,5,money,noun,👵,money paid regularly to someone after they stop working,My grandmother gets a {pension} from the government.,He lives on his {pension} after leaving the railways.,,"pension, nivritti vetan","पेंशन, निवृत्ति वेतन","पेन्शन, निवृत्तिवेतन",પેન્શન
+assumption,5,6,mind,noun,💭,something you accept as true without proof,Your whole plan is based on a wrong {assumption} about costs.,Don't make {assumptions} about people from the way they speak.,,"dhaarna, anumaan","धारणा, अनुमान","गृहीत धरलेली गोष्ट, समज","ધારણા, માન્યતા"
+adequate,5,0,describe,adjective,👌,enough or good enough for a purpose,Make sure you get {adequate} sleep before the exam.,The hostel does not have an {adequate} water supply in summer.,,"paryaapt, kaafi","पर्याप्त, काफ़ी","पुरेसे, पर्याप्त","પૂરતું, પર્યાપ્ત"
+threshold,5,7,describe,noun,🚪,the level at which something starts to happen,Income above this {threshold} must be shown in your tax return.,Children have a low {threshold} for boredom during long speeches.,,"seema, dehleez","सीमा, दहलीज़","मर्यादा, उंबरठा","મર્યાદા, ઉંબરો"
+facilitate,5,5,work,verb,🤝,to make an action or process easier,The new app will {facilitate} faster bank transfers.,Our professor {facilitated} the debate between the two groups.,,"aasaan banaana, suvidha dena","आसान बनाना, सुविधा देना","सोपे करणे, सुलभ करणे","સરળ બનાવવું, સુવિધા આપવી"
+renowned,5,7,character,adjective,🏅,famous and admired by many people,Lucknow is {renowned} for its kebabs and fine manners.,A {renowned} heart surgeon will visit our district hospital.,,"prasiddh, vikhyaat","प्रसिद्ध, विख्यात","विख्यात, नामांकित","પ્રખ્યાત, નામાંકિત"
+robust,5,7,describe,adjective,🏗️,strong and unlikely to break or fail,The bank needs a {robust} system to stop online fraud.,Our economy showed {robust} growth this quarter.,,"mazboot, sudridh","मज़बूत, सुदृढ़","भक्कम, बळकट","મજબૂત, સુદૃઢ"
+impose,5,7,society,verb,📜,"to force a rule, tax or punishment on people",The city may {impose} a fine for spitting on roads.,The government {imposed} a new tax on luxury cars.,,"lagaana, thopna","लगाना, थोपना","लादणे, लागू करणे","લાદવું, ઠોકી બેસાડવું"
+literacy,5,4,school,noun,📖,the ability to read and write,Kerala has the highest {literacy} rate among Indian states.,The campaign also teaches digital {literacy} to elderly people.,,saaksharta,साक्षरता,"साक्षरता, लिहिता-वाचता येणे",સાક્ષરતા

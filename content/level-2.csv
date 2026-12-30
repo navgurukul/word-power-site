@@ -1,0 +1,471 @@
+word,level,topic,group,pos,emoji,definition,example1,example2,alt,hinglish,hi,mr,gu
+kitchen,2,1,home,noun,🍳,the room where food is cooked,My mother is cooking in the {kitchen}.,Our {kitchen} has a small window.,,rasoi,रसोई,स्वयंपाकघर,રસોડું
+bedroom,2,1,home,noun,🛏️,a room where you sleep,My {bedroom} is next to the kitchen.,We have two {bedrooms} in our flat.,,"sone ka kamra, bedroom","सोने का कमरा, बेडरूम","झोपायची खोली, बेडरूम","સૂવાનો ઓરડો, બેડરૂમ"
+bathroom,2,1,home,noun,🛁,a room where you wash and bathe,The {bathroom} is at the end of the hall.,Please clean the {bathroom} today.,,"bathroom, snaanghar","बाथरूम, स्नानघर","बाथरूम, न्हाणीघर","બાથરૂમ, નાહવાની ઓરડી"
+mirror,2,1,home,noun,👀,glass in which you see yourself,She looks in the {mirror} before school.,There is a big {mirror} in the hall.,,"sheesha, aaina","शीशा, आईना",आरसा,અરીસો
+curtain,2,1,home,noun,🎭,cloth that hangs over a window,Close the {curtain} because the sun is bright.,Our new {curtains} are blue.,,parda,परदा,पडदा,પડદો
+kettle,2,1,home,noun,☕,a pot for boiling water,My father fills the {kettle} for tea.,The {kettle} is very hot.,,ketli,केतली,किटली,કીટલી
+stove,2,1,food,noun,🔥,a thing in the kitchen you cook on,The milk is on the {stove}.,Turn off the {stove} before you leave.,,"chulha, gas","चूल्हा, गैस","चूल, शेगडी, गॅस","ચૂલો, ગેસ"
+fridge,2,1,home,noun,❄️,a cold box that keeps food fresh,Put the milk in the {fridge}.,Our {fridge} is full of mangoes.,,fridge,फ्रिज,फ्रीज,ફ્રિજ
+cabbage,2,1,food,noun,🥬,a round vegetable with many green leaves,Mother makes {cabbage} sabzi on Monday.,This {cabbage} is very fresh.,,"patta gobhi, bandgobhi","पत्ता गोभी, बंदगोभी",कोबी,કોબી
+garlic,2,1,food,noun,🌿,a small white plant with a strong smell,Grandmother puts {garlic} in the chutney.,The dal smells of {garlic}.,,lehsun,लहसुन,लसूण,લસણ
+ginger,2,1,food,noun,🍵,a root with a hot taste,I like {ginger} in my tea.,Buy some {ginger} from the market.,,adrak,अदरक,आले,આદુ
+butter,2,1,food,noun,🍞,soft yellow food made from milk,I put {butter} on my toast.,We buy {butter} from the dairy.,,makkhan,मक्खन,लोणी,માખણ
+cheese,2,1,food,noun,🧀,a solid food made from milk,My brother wants {cheese} on his pizza.,This sandwich has {cheese} and tomato.,,cheese,चीज़,चीज,ચીઝ
+sandwich,2,1,food,noun,🥪,two slices of bread with food inside,I have a cheese {sandwich} for lunch.,Mumbai is famous for its {sandwiches}.,,sandwich,सैंडविच,सँडविच,સેન્ડવિચ
+coffee,2,1,food,noun,☕,a hot brown drink,My father drinks {coffee} every morning.,South Indian filter {coffee} is famous.,,coffee,कॉफ़ी,कॉफी,કૉફી
+chocolate,2,1,food,noun,🍫,a sweet brown food children love,He gave me a {chocolate} on my birthday.,Too much {chocolate} is bad for teeth.,,chocolate,चॉकलेट,चॉकलेट,ચોકલેટ
+medicine,2,1,body,noun,💊,something you take when you are ill,Take this {medicine} after food.,The {medicine} tastes bitter.,,"dawa, dawai","दवा, दवाई",औषध,દવા
+shoulder,2,1,body,noun,💪,where your arm joins your body,She carries her bag on one {shoulder}.,My father put me on his {shoulders}.,,kandha,कंधा,खांदा,ખભો
+elbow,2,1,body,noun,💪,the middle joint of your arm,I hurt my {elbow} playing cricket.,Don't put your {elbows} on the table.,,kohni,कोहनी,कोपर,કોણી
+chest,2,1,body,noun,💓,the front of your body below the neck,He has a pain in his {chest}.,The baby sleeps on her father's {chest}.,,chhaati,छाती,छाती,છાતી
+stairs,2,1,home,noun,🏢,steps that go up to another floor,"Our lift is broken, so take the {stairs}.",Grandmother walks up the {stairs} slowly.,,seedhiyaan,सीढ़ियाँ,"जिना, पायऱ्या","દાદર, પગથિયાં"
+scissors,2,4,home,noun,✂️,"a tool with two blades for cutting paper, cloth or hair",Cut the paper with {scissors}.,Who took my {scissors} from the table?,,kainchi,कैंची,कात्री,કાતર
+glove,2,0,home,noun,🧤,a cover for your hand,I wear {gloves} in the cold.,She lost one {glove} on the bus.,,dastaana,दस्ताना,हातमोजा,હાથમોજું
+sweater,2,0,home,noun,🧥,a warm woollen top for cold days,My grandmother made this {sweater}.,Wear your {sweater} in winter.,,sweater,स्वेटर,स्वेटर,સ્વેટર
+jacket,2,0,home,noun,🧥,a short coat,He wears a {jacket} on the bike.,My new {jacket} is black.,,jacket,जैकेट,जॅकेट,જૅકેટ
+trousers,2,0,home,noun,👖,clothing that covers each leg separately,His school {trousers} are grey.,These {trousers} are too long for me.,,"pant, patloon","पैंट, पतलून","पँट, विजार","પેન્ટ, પાટલૂન"
+pickle,2,1,food,noun,🥒,"fruit or vegetables kept in oil, vinegar or salt water so they last",Grandmother makes mango {pickle} every summer.,I like lemon {pickle} with rice.,,achaar,अचार,लोणचे,અથાણું
+peanut,2,1,food,noun,🥜,a small nut that grows in the ground,We eat roasted {peanuts} in winter.,This {peanut} chikki is very sweet.,,moongphali,मूँगफली,शेंगदाणा,"મગફળી, સીંગ"
+spice,2,1,food,noun,🌶️,a powder or seed that adds strong taste,Turmeric is a yellow {spice}.,Indian food has many {spices}.,,masaala,मसाला,मसाला,મસાલો
+meal,2,1,food,noun,🍽️,"food eaten at one time, like lunch",Thank you for the lovely {meal}.,We eat three {meals} a day.,,"bhojan, khaana","भोजन, खाना",जेवण,"ભોજન, જમણ"
+toothbrush,2,1,body,noun,🦷,a small tool for cleaning your teeth,I use a soft {toothbrush}.,Buy a new {toothbrush} every three months.,,toothbrush,टूथब्रश,दात घासायचा ब्रश,ટૂથબ્રશ
+balcony,2,1,home,noun,🏢,a small open place outside an upper room,We dry clothes on the {balcony}.,Grandmother sits on the {balcony} in the evening.,,"balcony, chhajja","बालकनी, छज्जा","गॅलरी, बाल्कनी","બાલ્કની, ઝરૂખો"
+husband,2,2,family,noun,👨,the man a woman is married to,Her {husband} works in a bank.,My aunt and her {husband} live in Pune.,,pati,पति,"नवरा, पती",પતિ
+wife,2,2,family,noun,👩,the woman a man is married to,His {wife} is a teacher.,Uncle came to the wedding with his {wife}.,,patni,पत्नी,"बायको, पत्नी",પત્ની
+parent,2,2,family,noun,👪,a mother or a father,Each {parent} must sign the form.,My {parents} work in the city.,,"mata ya pita, abhibhavak","माता या पिता, अभिभावक","आई-वडील, पालक","માતા-પિતા, વાલી"
+nurse,2,5,body,noun,👩‍⚕️,a person who looks after patients,The {nurse} checked my fever.,My cousin is a {nurse} in a hospital.,,nurse,नर्स,"परिचारिका, नर्स",નર્સ
+driver,2,5,work,noun,🚕,a person who steers a car or bus,The bus {driver} stops at our school.,Our taxi {driver} knows every road.,,driver,ड्राइवर,"ड्रायव्हर, चालक",ડ્રાઇવર
+shopkeeper,2,5,work,noun,🏪,a person who owns a shop,The {shopkeeper} gave me the change.,Our {shopkeeper} gives sweets to children.,,dukaandaar,दुकानदार,"दुकानदार, दुकानवाला",દુકાનદાર
+tailor,2,5,work,noun,🧵,a person who makes and mends clothes,The {tailor} is stitching my school uniform.,Take this shirt to the {tailor}.,,darzi,दर्ज़ी,शिंपी,દરજી
+barber,2,5,work,noun,💈,a person who cuts men's hair,I go to the {barber} every month.,The {barber} also shaves my grandfather.,,naai,नाई,न्हावी,વાળંદ
+postman,2,5,work,noun,📮,a person who brings letters to homes,Our {postman} rides a bicycle.,The {postman} comes at eleven every day.,,daakiya,डाकिया,पोस्टमन,ટપાલી
+pilot,2,5,work,noun,✈️,a person who flies a plane,My cousin wants to be a {pilot}.,The {pilot} spoke to us before take-off.,,"pilot, vimaan chaalak","पायलट, विमान चालक","वैमानिक, पायलट",પાઇલટ
+singer,2,5,fun,noun,🎤,a person who makes music with their voice,Lata Mangeshkar was a great {singer}.,My sister wants to be a {singer}.,,gaayak,गायक,"गायक, गायिका",ગાયક
+dancer,2,5,fun,noun,💃,a person who moves to music,The {dancer} wore a red saree.,She is the best {dancer} in our school.,,"nartak, dancer","नर्तक, डांसर","नर्तक, नर्तकी","નર્તક, નૃત્યકાર"
+player,2,0,fun,noun,🏏,a person who takes part in a sport,Dhoni is my favourite cricket {player}.,Each team has eleven {players}.,,khiladi,खिलाड़ी,खेळाडू,ખેલાડી
+captain,2,0,character,noun,🏏,the leader of a team,Rohit is the {captain} of our team.,The {captain} chose to bat first.,,kaptaan,कप्तान,कर्णधार,"કેપ્ટન, સુકાની"
+soldier,2,7,work,noun,💂,a person who fights for the country,My uncle is a {soldier} in the army.,The {soldiers} march on Republic Day.,,"sainik, fauji","सैनिक, फ़ौजी","सैनिक, जवान",સૈનિક
+classroom,2,4,school,noun,🏫,a room where students learn,Our {classroom} has big windows.,Please keep the {classroom} clean.,,"kaksha, classroom","कक्षा, क्लासरूम","वर्ग, वर्गखोली",વર્ગખંડ
+lesson,2,4,school,noun,📖,a time when someone teaches you something,Today's English {lesson} is about birds.,I have a music {lesson} on Sunday.,,paath,पाठ,धडा,પાઠ
+homework,2,4,school,noun,📝,school tasks to finish after class,I finish my {homework} before dinner.,The teacher checks our {homework} daily.,,"grihkaarya, homework","गृहकार्य, होमवर्क",गृहपाठ,"ગૃહકાર્ય, લેસન"
+notebook,2,4,school,noun,📓,sheets of paper joined for writing on,Write your name on your {notebook}.,I need a new {notebook} for maths.,,copy,कॉपी,वही,"નોટબુક, ચોપડો"
+eraser,2,4,school,noun,✏️,a small thing that removes pencil marks,I rub out the mistake with an {eraser}.,My {eraser} smells like strawberry.,,rabad,रबड़,खोडरबर,રબર
+library,2,4,school,noun,📚,a place where you can borrow books,I read stories in the school {library}.,Our town has a small {library}.,,pustakaalay,पुस्तकालय,"ग्रंथालय, वाचनालय",પુસ્તકાલય
+exam,2,4,school,noun,📝,a test of what you have learnt,My maths {exam} is on Monday.,She passed her {exams} with good marks.,,"pariksha, imtihaan","परीक्षा, इम्तिहान",परीक्षा,પરીક્ષા
+subject,2,4,school,noun,📚,"something you study at school, like maths",My favourite {subject} is science.,We study six {subjects} in class seven.,,vishay,विषय,विषय,વિષય
+dictionary,2,4,school,noun,📕,a book that tells what words mean,Look up the word in a {dictionary}.,My {dictionary} has English and Hindi words.,,shabdkosh,शब्दकोश,"शब्दकोश, डिक्शनरी",શબ્દકોશ
+blackboard,2,4,school,noun,⬛,a dark surface teachers write on with chalk,The teacher writes on the {blackboard}.,Please clean the {blackboard} after class.,,"blackboard, shyaampat","ब्लैकबोर्ड, श्यामपट",फळा,"કાળું પાટિયું, બ્લેકબોર્ડ"
+story,2,4,school,noun,📖,"words that tell about things that happened, real or made up",Grandmother tells me a {story} every night.,I like {stories} about animals.,,kahaani,कहानी,गोष्ट,વાર્તા
+question,2,4,talk,noun,❓,something you ask to get an answer,The teacher asked me a {question}.,Read every {question} carefully.,,"sawaal, prashn","सवाल, प्रश्न",प्रश्न,"પ્રશ્ન, સવાલ"
+answer,2,4,talk,noun,✅,what you say back to a question,I know the {answer} to this sum.,Write your {answers} in the notebook.,,"jawaab, uttar","जवाब, उत्तर",उत्तर,"જવાબ, ઉત્તર"
+sentence,2,4,school,noun,✍️,a group of words that makes complete sense,Write one {sentence} about your family.,Every {sentence} starts with a capital letter.,,vaakya,वाक्य,वाक्य,વાક્ય
+crayon,2,4,school,noun,🖍️,a coloured wax stick for drawing,My little brother draws with {crayons}.,The red {crayon} is broken.,,"mom rang, crayon","मोम रंग, क्रेयॉन",मेणखडू,"મીણિયા રંગ, ક્રેયોન"
+science,2,4,school,noun,🔬,the study of nature and how things work,My {science} teacher is very kind.,We learn about plants in {science}.,,vigyaan,विज्ञान,"विज्ञान, शास्त्र",વિજ્ઞાન
+maths,2,4,school,noun,🔢,the study of numbers and shapes,Our {maths} class starts at nine.,I find {maths} easy and fun.,math,ganit,गणित,गणित,ગણિત
+history,2,4,school,noun,🏛️,the study of past times,We learn about Shivaji in {history}.,Our {history} book has many pictures.,,itihaas,इतिहास,इतिहास,ઇતિહાસ
+drawing,2,4,fun,noun,🎨,a picture made with a pencil or pen,She made a {drawing} of our house.,I have a {drawing} class on Friday.,,"chitra, drawing","चित्र, ड्राइंग",चित्र,ચિત્ર
+hobby,2,0,fun,noun,🎨,something you enjoy doing in free time,My {hobby} is collecting stamps.,Reading is a good {hobby}.,,shauk,शौक,छंद,શોખ
+prize,2,4,fun,noun,🏆,something you win for doing well,She won first {prize} in the race.,The {prize} was a big book.,,"inaam, puraskaar","इनाम, पुरस्कार",बक्षीस,ઇનામ
+holiday,2,0,fun,noun,🏖️,a day off from school or work,Tomorrow is a {holiday} for Holi.,We go to our village in the summer {holidays}.,,chhutti,छुट्टी,सुट्टी,રજા
+birthday,2,0,fun,noun,🎂,the same date every year as the day you were born,Today is my sister's {birthday}.,We cut a cake on my {birthday}.,,janmdin,जन्मदिन,वाढदिवस,જન્મદિવસ
+college,2,4,school,noun,🎓,a place to study after school,My sister goes to {college} by bus.,This {college} is very old.,,"college, mahavidyalay","कॉलेज, महाविद्यालय","महाविद्यालय, कॉलेज",કૉલેજ
+playground,2,4,fun,noun,⚽,an open place at school for games,We run in the {playground} at lunch.,The school {playground} is very big.,,khel ka maidaan,खेल का मैदान,"मैदान, क्रीडांगण",રમતનું મેદાન
+afternoon,2,0,time,noun,🌞,the time between noon and evening,It is very hot in the {afternoon}.,The baby sleeps every {afternoon}.,,dopahar,दोपहर,दुपार,બપોર
+weekend,2,0,time,noun,🎉,Saturday and Sunday,We visit our grandparents every {weekend}.,What did you do at the {weekend}?,,"shanivaar-ravivaar, weekend","शनिवार-रविवार, वीकेंड","आठवड्याची सुट्टी, वीकेंड","શનિ-રવિ, વીકએન્ડ"
+minute,2,0,time,noun,⏱️,sixty seconds; a short time,Please wait a {minute}.,The bus comes in ten {minutes}.,,minute,मिनट,मिनिट,મિનિટ
+calendar,2,0,time,noun,📅,"a chart showing days, weeks and months",Mark the date on the {calendar}.,We have a new {calendar} for this year.,,calendar,कैलेंडर,"दिनदर्शिका, कॅलेंडर",કેલેન્ડર
+season,2,8,time,noun,🍂,"a part of the year, like summer",Monsoon is my favourite {season}.,"Summer, winter and monsoon are {seasons} in India.",,"mausam, ritu","मौसम, ऋतु",ऋतू,"ઋતુ, મોસમ"
+summer,2,8,nature,noun,☀️,the hottest time of the year,We eat mangoes in {summer}.,The {summer} holidays start in May.,,"garmi, garmiyaan","गर्मी, गर्मियाँ",उन्हाळा,ઉનાળો
+winter,2,8,nature,noun,⛄,the coldest time of the year,Delhi is very cold in {winter}.,My grandmother makes laddoos every {winter}.,,"sardi, jaada","सर्दी, जाड़ा",हिवाळा,શિયાળો
+monsoon,2,8,nature,noun,🌧️,the season of heavy rain in India,The {monsoon} reaches Kerala in June.,Farmers wait for the {monsoon} every year.,,"barsaat, monsoon","बरसात, मानसून",पावसाळा,ચોમાસું
+weather,2,8,nature,noun,🌤️,"how hot, cold, wet or windy it is",The {weather} is nice today.,Check the {weather} before you go out.,,mausam,मौसम,हवामान,હવામાન
+thunder,2,8,nature,noun,⚡,the loud noise during a storm,The baby cried at the {thunder}.,I heard {thunder} last night.,,"garaj, baadalon ki gadgadaahat","गरज, बादलों की गड़गड़ाहट",ढगांचा गडगडाट,"ગાજવીજ, ગડગડાટ"
+desert,2,8,nature,noun,🐪,a dry land with sand and little rain,Camels can live in the {desert}.,The Thar {desert} is in Rajasthan.,,registaan,रेगिस्तान,वाळवंट,રણ
+island,2,8,nature,noun,🏝️,land with water all around it,We took a boat to the {island}.,Nobody lives on that small {island}.,,"dweep, taapu","द्वीप, टापू",बेट,ટાપુ
+town,2,9,places,noun,🏘️,a place smaller than a city,I grew up in a small {town}.,The {town} has a big market.,,"kasba, chhota shahar","कस्बा, छोटा शहर","छोटे शहर, गाव","નગર, કસબો"
+platform,2,9,places,noun,🚉,the place at a station beside the train,Our train comes on {platform} two.,The {platform} is very crowded today.,,platform,प्लेटफ़ॉर्म,"फलाट, प्लॅटफॉर्म",પ્લેટફોર્મ
+airport,2,9,places,noun,🛫,a place where planes land and take off,We reached the {airport} two hours early.,My uncle works at Delhi {airport}.,,hawai adda,हवाई अड्डा,विमानतळ,"એરપોર્ટ, હવાઈ મથક"
+restaurant,2,9,places,noun,🍽️,a place where you buy and eat meals,We ate dosa at a {restaurant}.,This {restaurant} is always full on Sunday.,,"restaurant, hotel","रेस्टोरेंट, होटल","उपाहारगृह, हॉटेल",રેસ્ટોરન્ટ
+cinema,2,9,fun,noun,🎬,a building where people watch films,We went to the {cinema} on Sunday.,The new {cinema} has big seats.,,"cinemaghar, theatre","सिनेमाघर, थिएटर","चित्रपटगृह, थिएटर","સિનેમાઘર, થિયેટર"
+museum,2,9,places,noun,🏛️,a building where old things are shown,Our class visited a {museum} in Delhi.,The {museum} has old coins and swords.,,sangrahaalay,संग्रहालय,वस्तुसंग्रहालय,સંગ્રહાલય
+factory,2,5,work,noun,🏭,a building where machines make things,My uncle works in a cloth {factory}.,This {factory} makes bicycles.,,"kaarkhaana, factory","कारख़ाना, फ़ैक्टरी",कारखाना,"કારખાનું, ફેક્ટરી"
+traffic,2,9,places,noun,🚦,all the cars and buses on the road,There is heavy {traffic} in the morning.,We were stuck in {traffic} for an hour.,,"traffic, yaataayaat","ट्रैफ़िक, यातायात","वाहतूक, ट्रॅफिक",ટ્રાફિક
+bicycle,2,9,places,noun,🚲,a two-wheeled machine you ride with your feet,I ride my {bicycle} to school.,My father bought me a new {bicycle}.,,cycle,साइकिल,सायकल,સાઇકલ
+aeroplane,2,9,places,noun,✈️,a machine with wings that carries people,The {aeroplane} flew over our house.,I sat in an {aeroplane} for the first time.,airplane,hawai jahaaz,हवाई जहाज़,विमान,વિમાન
+address,2,0,places,noun,🏠,the number and street where you live,Write your {address} on the form.,What is your new {address}?,,pata,पता,पत्ता,સરનામું
+gate,2,0,home,noun,🚪,a door in a wall or fence,Please close the {gate} behind you.,The school {gate} opens at eight.,,"phaatak, darwaaza","फाटक, दरवाज़ा","फाटक, गेट","દરવાજો, ઝાંપો"
+building,2,9,places,noun,🏢,a structure with walls and a roof,We live in a tall {building}.,That {building} has ten floors.,,imaarat,इमारत,इमारत,"ઇમારત, મકાન"
+country,2,7,society,noun,🗺️,a land with its own government,India is a big {country}.,Which {country} won the World Cup?,,desh,देश,देश,દેશ
+army,2,7,society,noun,🎖️,the soldiers of a country,My uncle is in the {army}.,The {army} helped people during the flood.,,"sena, fauj","सेना, फ़ौज","सैन्य, लष्कर","સેના, લશ્કર"
+signal,2,9,places,noun,🚦,lights that tell traffic to stop or go,Stop at the red {signal}.,The {signal} turned green.,,signal,सिग्नल,सिग्नल,સિગ્નલ
+helmet,2,9,places,noun,⛑️,a hard hat that keeps your head safe,Always wear a {helmet} on a bike.,My father bought a new {helmet}.,,helmet,हेलमेट,हेल्मेट,હેલ્મેટ
+suitcase,2,9,places,noun,🧳,a box-shaped bag for clothes when travelling,Pack your {suitcase} tonight.,My {suitcase} is too heavy.,,"suitcase, attachi","सूटकेस, अटैची","बॅग, सूटकेस","સૂટકેસ, બેગ"
+picnic,2,0,fun,noun,🧺,a meal you eat outside for fun,Our class went on a {picnic}.,We had a {picnic} by the river.,,picnic,पिकनिक,सहल,"પિકનિક, ઉજાણી"
+price,2,5,money,noun,🏷️,how much money something costs,The {price} of onions is very high.,What is the {price} of this shirt?,,"daam, keemat","दाम, कीमत",किंमत,કિંમત
+rupee,2,5,money,noun,💵,the money of India,This pen costs ten {rupees}.,Can you give me one {rupee}?,,rupaya,रुपया,रुपया,રૂપિયો
+job,2,5,work,noun,💼,work you do to earn money,My brother got a new {job}.,Her {job} is in a bank.,,naukri,नौकरी,नोकरी,નોકરી
+message,2,6,talk,noun,💬,words you send to someone,I sent a {message} to my friend.,Did you read my {message}?,,"sandesh, message","संदेश, मैसेज","निरोप, संदेश, मेसेज","સંદેશો, મેસેજ"
+newspaper,2,6,society,noun,📰,printed pages with the day's news,My father reads the {newspaper} every morning.,The {newspaper} comes at six.,,akhbaar,अख़बार,"वर्तमानपत्र, पेपर",છાપું
+parcel,2,6,places,noun,📦,something wrapped up and sent by post,A {parcel} came for you today.,The postman brought a big {parcel}.,,"parcel, packet","पार्सल, पैकेट","पार्सल, पुडके","પાર્સલ, પડીકું"
+stamp,2,6,home,noun,🏷️,a small piece of paper you stick on a letter to pay for posting it,Put a {stamp} on the letter.,My uncle collects old {stamps}.,,daak ticket,डाक टिकट,टपाल तिकीट,ટપાલ ટિકિટ
+envelope,2,6,home,noun,✉️,a paper cover for a letter,Put the letter in the {envelope}.,Write the address on the {envelope}.,,lifaafa,लिफ़ाफ़ा,"पाकीट, लिफाफा","કવર, પરબીડિયું"
+camera,2,0,science,noun,📷,a thing for taking photos,Uncle took our photo with his {camera}.,This phone has a good {camera}.,,camera,कैमरा,कॅमेरा,કૅમેરા
+computer,2,5,science,noun,💻,"a machine for typing, games and the internet",We learn to use a {computer} at school.,My sister works on a {computer} all day.,,computer,कंप्यूटर,"संगणक, कॉम्प्युटर",કમ્પ્યુટર
+television,2,0,fun,noun,📺,a box with a screen that shows programmes,We watch cricket on {television}.,Our {television} is in the living room.,,TV,टीवी,"दूरदर्शन, टीव्ही",ટીવી
+radio,2,0,fun,noun,📻,a machine that plays news and music,Grandfather listens to the {radio} every morning.,We heard the news on the {radio}.,,radio,रेडियो,रेडिओ,રેડિયો
+music,2,0,fun,noun,🎶,pleasant sounds made by voices or instruments,I listen to {music} on the bus.,My brother learns {music} from his guru.,,sangeet,संगीत,संगीत,સંગીત
+team,2,0,fun,noun,👥,a group of people who play together,Our school {team} won the match.,There are eleven players in each {team}.,,"team, dal","टीम, दल","संघ, टीम",ટીમ
+match,2,0,fun,noun,🏏,a game between two teams or players,We watched the cricket {match} on TV.,India won the {match} by ten runs.,,"match, muqaabla","मैच, मुक़ाबला","सामना, मॅच",મેચ
+football,2,0,fun,noun,⚽,a game where players kick a ball,Boys play {football} after school.,Our {football} team is very strong.,,football,फ़ुटबॉल,फुटबॉल,ફૂટબૉલ
+race,2,0,fun,noun,🏃,a contest to see who is fastest,She came first in the {race}.,The {race} starts at ten.,,daud,दौड़,शर्यत,"દોડ, રેસ"
+festival,2,0,society,noun,🎆,a special day people celebrate together,Diwali is my favourite {festival}.,We wear new clothes for every {festival}.,,tyohaar,त्योहार,सण,તહેવાર
+party,2,0,fun,noun,🎉,a time when friends meet to have fun,We had a {party} for my birthday.,Are you coming to the {party} tonight?,,party,पार्टी,पार्टी,પાર્ટી
+kite,2,0,fun,noun,🌬️,a paper toy you fly on a string,We fly a {kite} on Makar Sankranti.,My {kite} got stuck in a tree.,,patang,पतंग,पतंग,પતંગ
+idea,2,6,mind,noun,💡,a new thought about what to do,I have a good {idea}.,Whose {idea} was this trip?,,"vichaar, idea","विचार, आइडिया",कल्पना,"વિચાર, આઈડિયા"
+problem,2,6,mind,noun,❓,something that is wrong and needs fixing,There is a {problem} with my phone.,We have a water {problem} in summer.,,"samasya, pareshaani","समस्या, परेशानी","अडचण, समस्या","સમસ્યા, મુશ્કેલી"
+plan,2,6,mind,noun,🗺️,an idea about what you will do,What is your {plan} for Sunday?,We made a {plan} to visit Agra.,,"yojana, plan","योजना, प्लान","बेत, योजना","યોજના, પ્લાન"
+voice,2,2,body,noun,🗣️,the sound you make when you speak,My sister has a sweet {voice}.,I can hear my mother's {voice}.,,awaaz,आवाज़,आवाज,અવાજ
+colour,2,0,describe,noun,🎨,"red, blue and green are all these",My favourite {colour} is blue.,What {colour} is your new bag?,color,rang,रंग,रंग,રંગ
+circle,2,4,describe,noun,⭕,a perfectly round shape,Children stand in a {circle} to play.,Draw a {circle} around the right answer.,,"gola, vritt","गोला, वृत्त","वर्तुळ, गोल","વર્તુળ, ગોળ"
+square,2,4,describe,noun,⬛,a shape with four equal sides,A chessboard has many {squares}.,Cut the paper into a {square}.,,"varg, chaukor","वर्ग, चौकोर",चौरस,ચોરસ
+middle,2,0,describe,noun,🎯,the centre of something,Sit in the {middle} of the bench.,A tree stands in the {middle} of the field.,,beech,बीच,"मध्य, मधला भाग","વચ્ચે, મધ્ય"
+number,2,4,science,noun,🔢,"a sign like 1, 2 or 3",Think of a {number} from one to ten.,Ten is a bigger {number} than five.,,"sankhya, ank","संख्या, अंक","संख्या, आकडा","સંખ્યા, આંકડો"
+torch,2,0,home,noun,🔦,a small light you carry in your hand,Take a {torch} because the road is dark.,The {torch} needs new batteries.,,torch,टॉर्च,"टॉर्च, बॅटरी","ટોર્ચ, બૅટરી"
+thread,2,0,home,noun,🧵,a long thin string for sewing,I need black {thread} for my shirt.,The kite {thread} is very strong.,,dhaaga,धागा,दोरा,દોરો
+dream,2,3,body,noun,💭,pictures in your mind while you sleep,I had a funny {dream} last night.,Do you remember your {dreams}?,,sapna,सपना,स्वप्न,સપનું
+smoke,2,8,nature,noun,💨,a grey cloud that comes from a fire,Black {smoke} came from the factory.,The {smoke} made my eyes water.,,dhuaan,धुआँ,धूर,ધુમાડો
+flood,2,8,nature,noun,🌊,too much water covering the land,The {flood} damaged many houses.,There was a {flood} in our village.,,baadh,बाढ़,पूर,પૂર
+silver,2,5,nature,noun,🥈,a shiny grey metal used for jewellery,Grandmother gave me a {silver} coin.,These anklets are made of {silver}.,,chaandi,चाँदी,चांदी,ચાંદી
+chicken,2,8,animals,noun,🐔,a farm bird kept for eggs and meat,The {chicken} lays an egg every day.,There are ten {chickens} on the farm.,,murgi,मुर्गी,कोंबडी,મરઘી
+insect,2,8,animals,noun,🐜,a very small animal with six legs,An ant is a small {insect}.,There are many {insects} in the garden.,,keeda,कीड़ा,"कीटक, किडा","જીવડું, જંતુ"
+branch,2,8,nature,noun,🌳,an arm of a tree with leaves,A bird is sitting on the {branch}.,The wind broke a {branch} of the tree.,,"daal, tehni","डाल, टहनी",फांदी,ડાળી
+pond,2,8,nature,noun,🦆,a small area of still water,The village {pond} is full of fish.,Ducks swim in the {pond}.,,taalaab,तालाब,"तळे, डबके",તળાવ
+feather,2,8,animals,noun,🐦,a soft light thing that covers birds,She found a peacock {feather}.,"Birds have {feathers}, not hair.",,"pankh, par","पंख, पर",पीस,પીંછું
+wheat,2,8,food,noun,🌾,a grain used to make flour and bread,Farmers in Punjab grow {wheat}.,Rotis are made from {wheat}.,,gehun,गेहूँ,गहू,ઘઉં
+sugarcane,2,8,nature,noun,🎋,a tall plant with sweet juice,Farmers grow {sugarcane} near our village.,I love fresh {sugarcane} juice.,,ganna,गन्ना,ऊस,શેરડી
+cotton,2,8,nature,noun,☁️,soft white plant stuff used to make cloth,Gujarat grows a lot of {cotton}.,This shirt is made of {cotton}.,,"kapaas, rui","कपास, रुई",कापूस,"કપાસ, રૂ"
+throat,2,1,body,noun,🗣️,the inside of your neck,I have a sore {throat}.,Drink warm water for your {throat}.,,gala,गला,घसा,ગળું
+forehead,2,1,body,noun,🙇,the part of your face above your eyes,She put a bindi on her {forehead}.,Mother touched my {forehead} to check for fever.,,maatha,माथा,कपाळ,કપાળ
+moustache,2,1,body,noun,👨,hair above a man's top lip,My father has a thick {moustache}.,The actor has a long {moustache}.,mustache,moonchh,मूँछ,मिशी,મૂછ
+headache,2,1,body,noun,🤕,a pain inside your head,I have a bad {headache} today.,Loud music gives me a {headache}.,,sirdard,सिरदर्द,डोकेदुखी,માથાનો દુખાવો
+papaya,2,1,food,noun,🍈,a soft orange fruit with black seeds,I eat {papaya} for breakfast.,This {papaya} is very sweet.,,papeeta,पपीता,पपई,પપૈયું
+watermelon,2,1,food,noun,🍉,a big green fruit that is red inside,We eat {watermelon} in the hot summer.,This {watermelon} is red and juicy.,,tarbooz,तरबूज़,कलिंगड,તરબૂચ
+guava,2,1,food,noun,🍏,a green fruit with small hard seeds,I like {guava} with salt and chilli.,There is a {guava} tree in our garden.,,amrood,अमरूद,पेरू,જામફળ
+pineapple,2,1,food,noun,🍍,a sweet yellow fruit with a rough skin,We had {pineapple} juice at the wedding.,This {pineapple} is very sweet.,,ananaas,अनानास,अननस,અનાનસ
+cucumber,2,1,food,noun,🥒,a long green vegetable eaten raw,I like {cucumber} in my sandwich.,Mother cuts a {cucumber} for the salad.,,"kheera, kakdi","खीरा, ककड़ी",काकडी,કાકડી
+pumpkin,2,1,food,noun,🎃,a big round orange vegetable,My grandmother makes {pumpkin} sabzi.,We grow {pumpkins} in our garden.,,"kaddu, sitaphal","कद्दू, सीताफल",भोपळा,કોળું
+afraid,2,3,feelings,adjective,😨,feeling fear,My sister is {afraid} of dogs.,Are you {afraid} of the dark?,,dara hua,डरा हुआ,"घाबरलेला, भ्यालेला","ડરેલું, બીધેલું"
+surprised,2,3,feelings,adjective,😮,how you feel when something you did not expect happens,Mummy was {surprised} by my gift.,We were {surprised} to see snow.,,"hairaan, chakit","हैरान, चकित","आश्चर्यचकित, चकित","નવાઈ પામેલું, આશ્ચર્યચકિત"
+glad,2,3,feelings,adjective,😊,happy about something,I am {glad} you came today.,She is {glad} the exam is over.,,"khush, prasann","खुश, प्रसन्न","आनंदी, खूश","ખુશ, આનંદિત"
+pleased,2,3,feelings,adjective,🙂,happy because something went well,The teacher is {pleased} with my work.,Dadi was {pleased} with the food.,,"khush, santusht","खुश, संतुष्ट","खूश, समाधानी","ખુશ, સંતુષ્ટ"
+sorry,2,3,feelings,adjective,🙏,feeling bad about something you did,I am {sorry} I broke your pen.,He said he was {sorry} for being late.,,"sharminda, dukhi","शर्मिंदा, दुखी","दिलगीर, वाईट वाटलेला",દિલગીર
+unhappy,2,3,feelings,adjective,☹️,not happy; a little sad,The child looks {unhappy} today.,She is {unhappy} with her new school.,,"dukhi, udaas","दुखी, उदास","दुःखी, नाराज","દુઃખી, ઉદાસ"
+unlucky,2,3,describe,adjective,😞,having bad things happen by chance,We were {unlucky} to miss the bus.,He was {unlucky} in the match today.,,badkismat,बदकिस्मत,कमनशिबी,કમનસીબ
+friendly,2,3,character,adjective,🤝,kind and nice to other people,Our new neighbour is very {friendly}.,The shopkeeper gave a {friendly} smile.,,"milansaar, dostaana","मिलनसार, दोस्ताना","मनमिळाऊ, प्रेमळ","મળતાવડું, મિલનસાર"
+helpful,2,3,character,adjective,🙋,ready to help others,The station master was very {helpful}.,My brother is {helpful} in the kitchen.,,madadgaar,मददगार,"मदत करणारा, उपयोगी",મદદરૂપ
+smart,2,3,character,adjective,🎓,good at thinking and learning,My cousin is very {smart} and learns fast.,That was a {smart} answer.,,"hoshiyaar, tez","होशियार, तेज़",हुशार,"હોશિયાર, બુદ્ધિશાળી"
+wise,2,3,character,adjective,🦉,knowing a lot from life,My grandfather is a {wise} man.,It is {wise} to save some money.,,"samajhdaar, buddhimaan","समझदार, बुद्धिमान","शहाणा, समजूतदार","સમજદાર, ડાહ્યું"
+crazy,2,3,character,adjective,🤯,very strange or not sensible,It is {crazy} to ride a bike without a helmet.,What a {crazy} idea!,,"paagal, ajeeb","पागल, अजीब","वेडा, विचित्र","ગાંડું, વિચિત્ર"
+serious,2,3,character,adjective,😐,not joking or laughing,Papa looks {serious} today.,Please be {serious} in class.,,gambhir,गंभीर,गंभीर,ગંભીર
+famous,2,0,character,adjective,🌟,known by very many people,Sachin is a {famous} cricketer.,This shop is {famous} for its sweets.,,"mashhoor, prasiddh","मशहूर, प्रसिद्ध",प्रसिद्ध,"પ્રખ્યાત, જાણીતું"
+popular,2,0,character,adjective,👍,liked by many people,Cricket is very {popular} in India.,This is a {popular} song.,,lokpriya,लोकप्रिय,"लोकप्रिय, लोकांचा आवडता",લોકપ્રિય
+married,2,2,family,adjective,💍,having a husband or wife,My elder sister is {married} now.,Are you {married}?,,shaadishuda,शादीशुदा,"विवाहित, लग्न झालेला","પરણેલું, વિવાહિત"
+dear,2,2,family,adjective,💌,loved very much,She is my {dear} friend.,"Happy birthday, my {dear} friend!",,"pyaara, priya","प्यारा, प्रिय","प्रिय, लाडका","પ્રિય, વહાલું"
+blind,2,1,body,adjective,🕶️,not able to see,The {blind} man uses a white stick.,Our neighbour's old dog is {blind}.,,"andha, drishtiheen","अंधा, दृष्टिहीन","आंधळा, अंध","આંધળું, અંધ"
+deaf,2,1,body,adjective,👂,not able to hear,My grandfather is a little {deaf}.,The {deaf} boy talks in sign language.,,behra,बहरा,बहिरा,બહેરું
+ill,2,1,body,adjective,🤒,not well in the body,Mummy is {ill} with a fever.,He was {ill} for three days.,,beemaar,बीमार,आजारी,"બીમાર, માંદું"
+alive,2,8,body,adjective,🌱,living; not dead,The fish is still {alive}.,My great-grandmother is still {alive}.,,"zinda, jeevit","ज़िंदा, जीवित",जिवंत,"જીવતું, જીવંત"
+dead,2,8,body,adjective,🥀,no longer living,The plant is {dead} because nobody watered it.,We found a {dead} bird in the garden.,,"mara hua, mrit","मरा हुआ, मृत","मेलेला, मृत","મરેલું, મૃત"
+free,2,5,money,adjective,🆓,costing no money,The water at the station is {free}.,Children get {free} books at school.,,muft,मुफ़्त,"फुकट, मोफत",મફત
+dangerous,2,9,describe,adjective,⚠️,able to hurt you,This road is {dangerous} at night.,Snakes can be {dangerous}.,,khatarnaak,खतरनाक,धोकादायक,"ખતરનાક, જોખમી"
+different,2,6,describe,adjective,🔀,not like something else,My two brothers are very {different}.,We wear {different} clothes on Sunday.,,"alag, bhinn","अलग, भिन्न","वेगळा, निराळा","અલગ, જુદું"
+similar,2,6,describe,adjective,👯,almost the same,Your bag is {similar} to mine.,The twins look very {similar}.,,"milta-julta, samaan","मिलता-जुलता, समान","सारखा, मिळताजुळता","મળતું આવતું, સરખું"
+simple,2,4,describe,adjective,➖,not hard to do or understand,This is a {simple} question.,Dadi makes a {simple} dal for lunch.,,"saral, aasaan","सरल, आसान","सोपा, साधा","સરળ, સહેલું"
+difficult,2,4,describe,adjective,🧗,hard to do or understand,The English exam was {difficult}.,It is {difficult} to wake up early.,,"mushkil, kathin","मुश्किल, कठिन","अवघड, कठीण","અઘરું, મુશ્કેલ"
+important,2,6,describe,adjective,❗,mattering a lot,Sleep is {important} for children.,Papa has an {important} meeting today.,,"zaroori, mahatvapoorn","ज़रूरी, महत्वपूर्ण",महत्त्वाचा,"મહત્ત્વનું, અગત્યનું"
+interesting,2,4,describe,adjective,🤩,making you want to know more,This book is very {interesting}.,Our trip to the museum was {interesting}.,,"dilchasp, rochak","दिलचस्प, रोचक","मनोरंजक, रोचक",રસપ્રદ
+boring,2,4,describe,adjective,😑,not interesting at all,The film was long and {boring}.,Sitting at home all day is {boring}.,,"ubaau, boring","उबाऊ, बोरिंग",कंटाळवाणा,કંટાળાજનક
+useful,2,0,describe,adjective,🔧,helping you do something,A phone is very {useful}.,This bag is {useful} for the market.,,"kaam ka, upyogi","काम का, उपयोगी","उपयोगी, कामाचा","ઉપયોગી, કામનું"
+useless,2,0,describe,adjective,🗑️,not helping at all,This old pen is {useless} now.,A broken umbrella is {useless} in the rain.,,"bekaar, faaltu","बेकार, फ़ालतू","निरुपयोगी, बेकार","નકામું, બેકાર"
+wonderful,2,3,describe,adjective,🎉,"very, very good",We had a {wonderful} holiday in Goa.,What {wonderful} news!,,"bahut badhiya, shaandaar","बहुत बढ़िया, शानदार","अप्रतिम, छान","અદ્ભુત, સરસ"
+terrible,2,3,describe,adjective,👎,very bad,The traffic today is {terrible}.,I have a {terrible} cold.,,"bahut bura, bhayaanak","बहुत बुरा, भयानक","भयंकर, खूप वाईट","ભયંકર, ખૂબ ખરાબ"
+awful,2,3,describe,adjective,🤮,very bad or not nice,The medicine tastes {awful}.,The smell near the drain is {awful}.,,"bahut kharaab, ghatiya","बहुत खराब, घटिया","खूप वाईट, घाणेरडा",ખૂબ ખરાબ
+excellent,2,4,describe,adjective,🥇,"very, very good",You did {excellent} work in the test.,The food here is {excellent}.,,"bahut badhiya, uttam","बहुत बढ़िया, उत्तम","उत्कृष्ट, फार छान","ઉત્તમ, શ્રેષ્ઠ"
+amazing,2,3,describe,adjective,😲,very surprising and very good,The fireworks were {amazing}!,She has an {amazing} voice.,,"kamaal ka, adbhut","कमाल का, अद्भुत","आश्चर्यकारक, भन्नाट","અદ્ભુત, કમાલનું"
+fantastic,2,3,describe,adjective,✨,extremely good,The wedding food was {fantastic}.,You look {fantastic} in that kurta.,,"shaandaar, zabardast","शानदार, ज़बरदस्त","अप्रतिम, झकास","જબરદસ્ત, શાનદાર"
+pleasant,2,0,describe,adjective,😌,nice and enjoyable,The weather is {pleasant} today.,We had a {pleasant} evening by the sea.,,"suhaana, achchha","सुहाना, अच्छा","आल्हाददायक, छान","સુખદ, ખુશનુમા"
+special,2,0,describe,adjective,🎁,not usual; more important than others,Diwali is a {special} day for us.,Mummy made a {special} sweet today.,,"khaas, vishesh","खास, विशेष","खास, वेगळा","ખાસ, વિશેષ"
+right,2,4,describe,adjective,✔️,correct; not wrong,Your answer is {right}.,Is this the {right} train for Pune?,,"sahi, theek","सही, ठीक","बरोबर, योग्य","સાચું, બરાબર"
+real,2,6,describe,adjective,💎,not false; truly there,Is that a {real} gold ring?,The doll looks like a {real} baby.,,"asli, sachcha","असली, सच्चा","खरा, खराखुरा","સાચું, અસલી"
+sure,2,6,mind,adjective,👍,knowing something is true,Are you {sure} the shop is open?,I am {sure} she will come.,,"pakka, nishchit","पक्का, निश्चित","नक्की, खात्री","ચોક્કસ, ખાતરી"
+possible,2,6,describe,adjective,🤞,able to happen or be done,Is it {possible} to come early?,Rain is {possible} this evening.,,"mumkin, sambhav","मुमकिन, संभव",शक्य,"શક્ય, સંભવ"
+impossible,2,6,describe,adjective,🚫,not able to happen or be done,It is {impossible} to finish today.,Nothing is {impossible} if you try.,,"naamumkin, asambhav","नामुमकिन, असंभव",अशक्य,અશક્ય
+clear,2,4,describe,adjective,🔍,easy to see or understand,The teacher gave a {clear} answer.,Is the lesson {clear} now?,,"saaf, spasht","साफ़, स्पष्ट","स्पष्ट, सोपा","સ્પષ્ટ, ચોખ્ખું"
+necessary,2,6,describe,adjective,📌,needed; you must have it,Water is {necessary} for all life.,A ticket is {necessary} on the train.,,"zaroori, aavashyak","ज़रूरी, आवश्यक","आवश्यक, गरजेचा","જરૂરી, આવશ્યક"
+normal,2,0,describe,adjective,🆗,usual; like most others,It is a {normal} day at school.,His temperature is {normal} now.,,"saamaanya, aam","सामान्य, आम","सामान्य, नेहमीचा","સામાન્ય, રોજનું"
+main,2,0,describe,adjective,🎯,most important; biggest,The {main} road is very busy.,Rice is our {main} food.,,"mukhya, khaas","मुख्य, खास",मुख्य,મુખ્ય
+whole,2,0,describe,adjective,🍕,all of something,He ate the {whole} pizza.,It rained the {whole} day.,,"poora, saara","पूरा, सारा","पूर्ण, संपूर्ण","આખું, પૂરું"
+lost,2,9,places,adjective,🧭,not knowing where you are,The child was {lost} at the mela.,We got {lost} in the new city.,,"khoya hua, bhatka hua","खोया हुआ, भटका हुआ",हरवलेला,ખોવાયેલું
+modern,2,7,describe,adjective,🏙️,new and of today,Mumbai has many {modern} buildings.,My school has a {modern} computer lab.,,"aadhunik, naya","आधुनिक, नया",आधुनिक,આધુનિક
+public,2,9,society,adjective,🚻,for everyone to use,We sat in a {public} park.,Do not shout in {public} places.,,"saarvajanik, aam","सार्वजनिक, आम",सार्वजनिक,"જાહેર, સાર્વજનિક"
+private,2,9,society,adjective,🔒,for one person or group only,This is a {private} road.,My cousin goes to a {private} school.,,"niji, private","निजी, प्राइवेट",खाजगी,ખાનગી
+national,2,7,society,adjective,🇮🇳,of the whole country,The tiger is our {national} animal.,Today is a {national} holiday.,,raashtriya,राष्ट्रीय,"राष्ट्रीय, देशाचा",રાષ્ટ્રીય
+light,2,0,describe,adjective,🎈,weighing very little; easy to lift,This bag is {light} and easy to carry.,Cotton clothes are {light} and cool.,,halka,हल्का,हलका,"હળવું, હલકું"
+large,2,0,describe,adjective,🐘,big in size,We live in a {large} house.,A {large} crowd came to the match.,,"bada, vishaal","बड़ा, विशाल",मोठा,મોટું
+thick,2,0,describe,adjective,📚,not thin; with a lot of space between one side and the other,This is a {thick} book.,Dadi wears a {thick} shawl in winter.,,mota,मोटा,जाड,જાડું
+straight,2,0,describe,adjective,📏,not bending or curving,Draw a {straight} line.,"She has long, {straight} hair.",,seedha,सीधा,सरळ,સીધું
+boiling,2,1,describe,adjective,♨️,"very, very hot",Be careful with {boiling} water.,It is {boiling} in Chennai in May.,,"ubalta, khaulta","उबलता, खौलता","उकळता, कढत",ઉકળતું
+freezing,2,8,describe,adjective,🥶,"very, very cold",It is {freezing} in Shimla.,My hands are {freezing} in this cold.,,"bahut thanda, jama dene wala","बहुत ठंडा, जमा देने वाला","खूप थंड, गोठवणारा",ખૂબ ઠંડું
+foggy,2,8,nature,adjective,🌫️,"with thick mist, hard to see",Delhi is {foggy} in January.,Trains run late on {foggy} mornings.,,"kohre wala, dhundh bhara","कोहरे वाला, धुंध भरा","धुक्याचा, धुके असलेला",ધુમ્મસવાળું
+stormy,2,8,nature,adjective,⛈️,with strong wind and heavy rain,Fishermen stay home on {stormy} days.,It was a {stormy} night.,,toofaani,तूफ़ानी,वादळी,તોફાની
+cooked,2,1,food,adjective,🍳,made ready to eat with heat,"Eat {cooked} food, not raw meat.",The rice is not {cooked} yet.,,paka hua,पका हुआ,शिजवलेला,રાંધેલું
+golden,2,0,describe,adjective,🌟,shining like gold,She wore a {golden} sari.,The fields look {golden} in the sun.,,sunehra,सुनहरा,सोनेरी,સોનેરી
+wooden,2,0,describe,adjective,🌳,made of wood,We sit on a {wooden} bench.,Grandpa has a {wooden} box.,,lakdi ka,लकड़ी का,लाकडी,લાકડાનું
+electric,2,7,science,adjective,🔌,working with electricity,We bought an {electric} kettle.,Many people now drive {electric} scooters.,,"bijli ka, bijli wala","बिजली का, बिजली वाला",विजेचा,"ઇલેક્ટ્રિક, વીજળીનું"
+closed,2,0,describe,adjective,🔐,not open; shut,The bank is {closed} on Sunday.,Keep the door {closed}.,,band,बंद,बंद,બંધ
+plain,2,0,describe,adjective,📄,"simple, with nothing added",I like {plain} rice with dal.,She wore a {plain} white kurta.,,saada,सादा,साधा,સાદું
+quick,2,0,time,adjective,⚡,done in a short time,Let us have a {quick} lunch.,She gave a {quick} answer.,,"jaldi, tez","जल्दी, तेज़","जलद, झटपट","ઝડપી, જલદી"
+next,2,0,time,adjective,➡️,coming just after this one,We have a test {next} week.,Get off at the {next} stop.,,agla,अगला,पुढचा,"આવતું, પછીનું"
+last,2,0,time,adjective,🔚,coming after all the others,This is the {last} bus tonight.,December is the {last} month.,,"aakhri, pichhla","आख़िरी, पिछला",शेवटचा,છેલ્લું
+daily,2,0,time,adjective,📅,happening every day,Papa reads the {daily} newspaper.,Walking is part of my {daily} routine.,,"roz ka, dainik","रोज़ का, दैनिक","रोजचा, दैनंदिन","રોજનું, દૈનિક"
+left,2,0,places,adjective,⬅️,on the side of your heart,I write with my {left} hand.,Take the {left} road at the temple.,,"baayaan, ulta","बायाँ, उल्टा",डावा,ડાબું
+fine,2,1,body,adjective,👌,well and healthy; all right,"I am {fine}, thank you.",Dadi is {fine} now after the fever.,,"theek, achchha","ठीक, अच्छा","बरा, ठीक","સારું, બરાબર"
+unhealthy,2,1,body,adjective,🍟,bad for your body,Too much sugar is {unhealthy}.,Chips are an {unhealthy} snack.,,sehat ke liye bura,सेहत के लिए बुरा,आरोग्यासाठी वाईट,તંદુરસ્તી માટે ખરાબ
+fried,2,1,food,adjective,🍤,cooked in hot oil,I love {fried} fish.,We ate {fried} pakoras with tea.,,tala hua,तला हुआ,तळलेला,તળેલું
+often,2,0,time,adverb,🔂,many times,We {often} play cricket after school.,It {often} rains in July.,,"aksar, baar-baar","अक्सर, बार-बार","अनेकदा, वारंवार","વારંવાર, ઘણી વાર"
+sometimes,2,0,time,adverb,🎲,"at some times, not always",I {sometimes} walk to school.,My uncle {sometimes} visits us.,,kabhi-kabhi,कभी-कभी,कधीकधी,"ક્યારેક, કોઈ વાર"
+usually,2,0,time,adverb,📆,most of the time,I {usually} eat lunch at one.,We {usually} go to bed at ten.,,"aam taur par, aksar","आमतौर पर, अक्सर","सहसा, बहुतेक वेळा","સામાન્ય રીતે, મોટે ભાગે"
+already,2,0,time,adverb,✔️,"before now, or before expected",I have {already} eaten my lunch.,The train has {already} left.,,"pehle hi, ab tak","पहले ही, अब तक",आधीच,"પહેલેથી, ક્યારનું"
+almost,2,0,describe,adverb,🔜,nearly; not quite,It is {almost} time for school.,I {almost} missed the bus.,,"lagbhag, kareeb","लगभग, करीब","जवळजवळ, जवळपास","લગભગ, આશરે"
+outside,2,0,places,adverb,🌳,not in a building,The children are playing {outside}.,Please wait {outside} for a minute.,,baahar,बाहर,बाहेर,બહાર
+inside,2,0,places,adverb,🏠,in a room or building,"It is raining, so come {inside}.",We stayed {inside} all day.,,andar,अंदर,आत,અંદર
+downstairs,2,1,home,adverb,⬇️,to or on a lower floor,Dadi is waiting {downstairs}.,Please go {downstairs} and get the milk.,,"neeche, neeche ki manzil par","नीचे, नीचे की मंज़िल पर","खाली, खालच्या मजल्यावर","નીચે, નીચેના માળે"
+once,2,0,time,adverb,1️⃣,one time only,I visit my grandmother {once} a week.,Read the question {once} more.,,ek baar,एक बार,एकदा,એક વાર
+twice,2,0,time,adverb,2️⃣,two times,Brush your teeth {twice} a day.,I have been to Delhi {twice}.,,do baar,दो बार,"दोनदा, दोन वेळा",બે વાર
+ago,2,0,time,adverb,⌛,"before now, back in time",We moved here two years {ago}.,The bus left five minutes {ago}.,,pehle,पहले,"पूर्वी, आधी",પહેલાં
+away,2,9,places,adverb,👋,to or at another place,My school is far {away}.,The dog ran {away} from the boy.,,door,दूर,"दूर, लांब",દૂર
+back,2,9,places,adverb,↩️,to the place where it was before,Please give my pen {back}.,Papa will come {back} at six.,,waapas,वापस,परत,પાછું
+everywhere,2,9,places,adverb,🌍,in all places,There are lights {everywhere} at Diwali.,I looked {everywhere} for my keys.,,"har jagah, sab jagah","हर जगह, सब जगह","सगळीकडे, सर्वत्र","બધે, દરેક જગ્યાએ"
+somewhere,2,9,places,adverb,📌,in or to some place,My phone is {somewhere} in this room.,Let us go {somewhere} this Sunday.,,kahin,कहीं,कुठेतरी,ક્યાંક
+anywhere,2,9,places,adverb,🗺️,in or to any place,I cannot find my book {anywhere}.,You can sit {anywhere} you like.,,kahin bhi,कहीं भी,कुठेही,"ક્યાંય પણ, ગમે ત્યાં"
+maybe,2,6,mind,adverb,🤷,possibly; it may be so,"Papa is busy, so {maybe} he will come late today.","The park is closed today, but {maybe} we can go tomorrow.",,shaayad,शायद,कदाचित,કદાચ
+really,2,6,describe,adverb,💯,very; truly,This mango is {really} sweet.,I {really} like my new school.,,"sach mein, bahut","सच में, बहुत","खरंच, खूप","ખરેખર, ખૂબ"
+also,2,6,time,adverb,➕,as well; too,My sister {also} plays the tabla.,I {also} want some tea.,,bhi,भी,"सुद्धा, पण",પણ
+well,2,0,describe,adverb,👍,in a good way,She sings very {well}.,Did you sleep {well}?,,achchhi tarah,अच्छी तरह,"चांगल्या प्रकारे, नीट",સારી રીતે
+badly,2,0,describe,adverb,👎,in a bad way,Our team played {badly} today.,He was {badly} hurt in the fall.,,buri tarah,बुरी तरह,वाईट रीतीने,ખરાબ રીતે
+carefully,2,0,describe,adverb,🧐,paying attention so nothing goes wrong,Cross the road {carefully}.,Read the question {carefully}.,,"dhyaan se, saavdhaani se","ध्यान से, सावधानी से","काळजीपूर्वक, नीट","ધ્યાનથી, સાવધાનીથી"
+easily,2,0,describe,adverb,🙌,without difficulty,She {easily} won the race.,You can {easily} get a bus here.,,aasaani se,आसानी से,"सहज, सहजपणे","સહેલાઈથી, સરળતાથી"
+happily,2,3,feelings,adverb,😄,in a happy way,The children played {happily} in the park.,They lived {happily} in the village.,,khushi se,ख़ुशी से,आनंदाने,ખુશીથી
+sadly,2,3,feelings,adverb,😢,in a sad way,She looked {sadly} at the broken toy.,He waved {sadly} at the train.,,"dukhi hokar, udaasi se","दुखी होकर, उदासी से",दुःखाने,"દુઃખથી, ઉદાસ થઈને"
+suddenly,2,0,time,adverb,💥,quickly and not expected,The lights {suddenly} went out.,It {suddenly} started to rain.,,achaanak,अचानक,अचानक,અચાનક
+finally,2,0,time,adverb,🏁,after a long time; at last,The bus {finally} came at nine.,We {finally} reached home.,,"aakhirkaar, ant mein","आख़िरकार, अंत में","शेवटी, अखेर","છેવટે, આખરે"
+safely,2,9,describe,adverb,🚗,without getting hurt,We reached Mumbai {safely}.,Please drive {safely} at night.,,"surakshit, sahi-salaamat","सुरक्षित, सही-सलामत",सुरक्षितपणे,સલામત રીતે
+forward,2,9,places,adverb,⏩,towards the front,Please move {forward} in the line.,He stepped {forward} to get the prize.,,aage,आगे,पुढे,આગળ
+common,2,0,describe,adjective,👥,seen or found very often,Colds are {common} in winter.,Sharma is a {common} name.,,"aam, saamaanya","आम, सामान्य","सामान्य, नेहमीचा","સામાન્ય, સાધારણ"
+unusual,2,0,describe,adjective,🦄,not seen or done often,It is {unusual} to see snow here.,She has an {unusual} pet.,,"anokha, asaamaanya","अनोखा, असामान्य","वेगळा, असामान्य","અનોખું, અસામાન્ય"
+unsafe,2,9,describe,adjective,🚧,not safe; dangerous,This old bridge is {unsafe}.,The water is {unsafe} to drink.,,"asurakshit, khatarnaak","असुरक्षित, खतरनाक","असुरक्षित, धोकादायक","અસુરક્ષિત, જોખમી"
+unkind,2,3,character,adjective,😒,not nice or caring to others,It is {unkind} to laugh at others.,He said {unkind} things to me.,,"rookha, kathor","रूखा, कठोर","निर्दयी, कठोर","નિર્દય, કઠોર"
+muddy,2,8,nature,adjective,🐷,covered with wet earth,The road is {muddy} after the rain.,Take off your {muddy} shoes.,,"keechad wala, keechad se bhara","कीचड़ वाला, कीचड़ से भरा","चिखलाचा, चिखलाने भरलेला",કાદવવાળું
+sandy,2,8,nature,adjective,🏖️,covered with sand,We played on the {sandy} beach.,The desert is hot and {sandy}.,,reteela,रेतीला,"वाळूचा, रेताड",રેતાળ
+pure,2,1,describe,adjective,💧,not mixed with anything else,This is {pure} cow's ghee.,The water here is clean and {pure}.,,"shuddh, asli","शुद्ध, असली",शुद्ध,"શુદ્ધ, ચોખ્ખું"
+outdoors,2,8,nature,adverb,🏕️,"outside, in the open air",Children love to play {outdoors}.,We slept {outdoors} on the roof.,,"baahar, khule mein","बाहर, खुले में","बाहेर, मोकळ्या जागेत","બહાર, ખુલ્લામાં"
+nowhere,2,9,places,adverb,🚷,not in or to any place,My keys are {nowhere} to be found.,There is {nowhere} to sit here.,,kahin nahi,कहीं नहीं,कुठेच नाही,ક્યાંય નહીં
+luckily,2,3,time,adverb,🍀,by good chance,We {luckily} got the last two seats.,"I fell, but {luckily} I was not hurt.",,"kismat se, shukr hai","किस्मत से, शुक्र है","सुदैवाने, नशिबाने","સદ્ભાગ્યે, નસીબજોગે"
+politely,2,3,character,adverb,🙇,"in a nice, respectful way",He {politely} asked for some water.,Please speak {politely} to elders.,,"vinamrata se, tameez se","विनम्रता से, तमीज़ से",नम्रपणे,"નમ્રતાથી, વિનયથી"
+quietly,2,0,describe,adverb,🤐,making very little sound,"The baby is sleeping, so talk {quietly}.",She {quietly} closed the door.,,"chupchaap, dheere se","चुपचाप, धीरे से","शांतपणे, गुपचूप","શાંતિથી, ચૂપચાપ"
+begin,2,0,time,verb,▶️,to start something,Classes {begin} at nine every morning.,The wedding will {begin} after sunset.,,shuru karna,शुरू करना,सुरू करणे,શરૂ કરવું
+start,2,0,time,verb,🏁,to do the first part of something,Riya {starts} school next week.,Let's {start} our homework now.,,"shuru karna, chaalu karna","शुरू करना, चालू करना","सुरू करणे, चालू करणे","શરૂ કરવું, ચાલુ કરવું"
+travel,2,9,places,verb,🧳,to go from one place to another,We {travel} to Pune by train.,My uncle {travels} for work every month.,,"safar karna, yaatra karna","सफ़र करना, यात्रा करना",प्रवास करणे,મુસાફરી કરવી
+cross,2,9,places,verb,🚸,to go to the other side,Look both ways before you {cross} the road.,We {crossed} the river by boat.,,paar karna,पार करना,ओलांडणे,"પાર કરવું, ઓળંગવું"
+enjoy,2,3,feelings,verb,😊,to feel happy doing something,We {enjoy} playing cricket after school.,Did you {enjoy} the movie?,,"maza lena, aanand lena","मज़ा लेना, आनंद लेना","आनंद घेणे, मजा करणे","મજા માણવી, આનંદ લેવો"
+follow,2,9,actions,verb,👣,to go behind someone,The puppy {follows} me to school.,Please {follow} me to the classroom.,,"peechhe chalna, peechhe aana","पीछे चलना, पीछे आना","मागे जाणे, मागे येणे","પાછળ જવું, પાછળ આવવું"
+hope,2,3,feelings,verb,🤞,to want something good to happen,I {hope} it rains today.,We {hope} India wins the match.,,ummeed karna,उम्मीद करना,"आशा करणे, आशा ठेवणे",આશા રાખવી
+hurt,2,1,body,verb,🤕,to be painful,My tooth {hurts} when I eat sweets.,Does your leg still {hurt}?,,"dukhna, dard hona","दुखना, दर्द होना",दुखणे,દુખવું
+join,2,2,work,verb,👥,to become a member of a group,Rahul wants to {join} the cricket team.,My sister will {join} the school choir.,,"shaamil hona, judna","शामिल होना, जुड़ना",सामील होणे,જોડાવું
+kill,2,8,actions,verb,🦟,to make someone or something die,This spray {kills} mosquitoes.,Please don't {kill} the little spider.,,"maarna, maar daalna","मारना, मार डालना","मारणे, मारून टाकणे",મારી નાખવું
+miss,2,3,feelings,verb,😢,to feel sad when someone is away,I {miss} my friends in the village.,Nani {misses} us when we leave.,,"yaad karna, yaad aana","याद करना, याद आना",आठवण येणे,"યાદ કરવું, યાદ આવવું"
+move,2,0,actions,verb,📦,to change the place of something,Help me {move} this heavy table.,Please {move} your bag from the seat.,,"hataana, khiskaana","हटाना, खिसकाना","हलवणे, सरकवणे",ખસેડવું
+remember,2,4,mind,verb,🧠,to keep something in your mind,I {remember} my first day at school.,Please {remember} to bring your lunch.,,"yaad rakhna, yaad hona","याद रखना, याद होना","लक्षात ठेवणे, आठवणे",યાદ રાખવું
+stay,2,9,places,verb,🏨,to live somewhere for a short time,We {stay} with Nani every summer.,We {stayed} in a hotel in Goa.,,"rehna, thaharna","रहना, ठहरना","राहणे, मुक्काम करणे","રહેવું, રોકાવું"
+thank,2,6,talk,verb,🙏,to say you are glad for their help,Always {thank} the bus driver.,We {thanked} Aunty for the sweets.,,"dhanyavaad dena, shukriya kehna","धन्यवाद देना, शुक्रिया कहना","आभार मानणे, धन्यवाद देणे",આભાર માનવો
+turn,2,9,places,verb,↪️,to change direction,Please {turn} left at the temple.,The auto {turned} into our lane.,,mudna,मुड़ना,वळणे,વળવું
+worry,2,3,feelings,verb,😟,to keep thinking about a problem,Don't {worry} about the exam.,Mummy {worries} when I come home late.,,"chinta karna, fikr karna","चिंता करना, फ़िक्र करना",काळजी करणे,ચિંતા કરવી
+break,2,1,actions,verb,🔨,to make something go into pieces,"Be careful, don't {break} the glass.",The cup will {break} if it falls.,,todna,तोड़ना,"तोडणे, फोडणे","તોડવું, ફોડવું"
+change,2,0,time,verb,🔄,to make something different,Please {change} your wet clothes.,The weather {changes} in October.,,badalna,बदलना,बदलणे,બદલવું
+check,2,4,mind,verb,✔️,to look to see if it is right,Please {check} your answers again.,The teacher {checks} our homework daily.,,"jaanchna, check karna","जाँचना, चेक करना",तपासणे,તપાસવું
+copy,2,4,school,verb,📝,to write or make the same thing again,Please {copy} these words into your notebook.,Don't {copy} your friend's answers.,,"nakal karna, utaarna","नक़ल करना, उतारना","नक्कल करणे, उतरवून घेणे","નકલ કરવી, ઉતારવું"
+cover,2,1,home,verb,🥘,to put something over another thing,Please {cover} the food with a plate.,Mummy {covers} the milk at night.,,"dhakna, dhaankna","ढकना, ढँकना",झाकणे,ઢાંકવું
+fight,2,2,family,verb,😠,to argue or hit in anger,My brother and I {fight} over the remote.,The two dogs {fought} on the street.,,"ladna, jhagadna","लड़ना, झगड़ना",भांडणे,"લડવું, ઝઘડવું"
+hang,2,1,home,verb,🧥,"to put something on a hook, nail or line so it is held from the top",Please {hang} your bag on the hook.,Mummy {hangs} the clothes outside to dry.,,"taangna, latkaana","टाँगना, लटकाना","टांगणे, अडकवणे","લટકાવવું, ટાંગવું"
+hunt,2,8,animals,verb,🐅,to chase and kill animals for food,Tigers {hunt} deer in the forest.,Cats {hunt} mice at night.,,shikaar karna,शिकार करना,शिकार करणे,શિકાર કરવો
+jog,2,0,body,verb,🏃,to run slowly for exercise,Papa {jogs} in the park every morning.,Let's {jog} around the ground.,,"dheere daudna, jogging karna","धीरे दौड़ना, जॉगिंग करना","हळू पळणे, जॉगिंग करणे","ધીમે દોડવું, જોગિંગ કરવું"
+lift,2,0,actions,verb,🏋️,to move something up,I can't {lift} this heavy box.,Papa {lifts} me onto his shoulders.,,uthaana,उठाना,उचलणे,"ઊંચકવું, ઉપાડવું"
+mend,2,1,home,verb,🛠️,to make a broken thing good again,Dadi {mends} my torn shirt.,The cobbler {mended} my old sandals.,,"marammat karna, theek karna","मरम्मत करना, ठीक करना","दुरुस्त करणे, शिवणे","સાંધવું, રિપેર કરવું"
+order,2,5,money,verb,📋,to ask for food or goods,Let's {order} pizza tonight.,Papa {ordered} a new phone online.,,"mangwaana, order karna","मँगवाना, ऑर्डर करना",मागवणे,"મંગાવવું, ઓર્ડર કરવો"
+pick,2,8,actions,verb,🍎,to take flowers or fruit from a plant,We {pick} mangoes from Nana's tree.,Don't {pick} flowers in the park.,,"todna, chunna","तोड़ना, चुनना","तोडणे, खुडणे","તોડવું, ચૂંટવું"
+rub,2,1,actions,verb,🧽,to press and move on a surface,Dadi {rubs} oil into my hair.,Don't {rub} your eyes with dirty hands.,,"ragadna, malna","रगड़ना, मलना","घासणे, चोळणे",ઘસવું
+sail,2,9,places,verb,⛵,to travel on water in a boat,Fishermen {sail} out early in the morning.,Big ships {sail} from Mumbai port.,,"naav se jaana, jahaaz se jaana","नाव से जाना, जहाज़ से जाना","होडीने जाणे, जहाजाने जाणे","વહાણમાં જવું, હોડીમાં જવું"
+save,2,5,money,verb,🐷,to keep money to use later,I {save} coins in my piggy bank.,We must {save} money for the trip.,,"bachaana, bachat karna","बचाना, बचत करना","बचत करणे, वाचवणे","બચાવવું, બચત કરવી"
+shine,2,8,nature,verb,☀️,to give out bright light,The sun {shines} brightly in May.,Her new shoes {shine} in the light.,,chamakna,चमकना,"चमकणे, प्रकाशणे","ચમકવું, પ્રકાશવું"
+shut,2,1,actions,verb,🙈,"to close a door, box or your eyes",Please {shut} the gate behind you.,Now {shut} your eyes and sleep.,,band karna,बंद करना,"बंद करणे, मिटणे",બંધ કરવું
+sort,2,4,actions,verb,🗂️,to put things into groups,We {sort} the dry and wet waste.,Please {sort} the books by size.,,"chhaantna, alag karna","छाँटना, अलग करना","वेगळे करणे, निवडणे","અલગ કરવું, છટણી કરવી"
+steal,2,2,society,verb,🦹,to take something that is not yours,Monkeys {steal} food from the temple.,Someone {stole} my bicycle yesterday.,,"churaana, chori karna","चुराना, चोरी करना","चोरणे, चोरी करणे","ચોરવું, ચોરી કરવી"
+wish,2,2,talk,verb,🎂,"to say you hope someone will have something good, like a happy birthday",We {wish} Dadi a happy birthday.,Everyone {wished} me a happy Diwali.,,"shubhkaamnaayein dena, badhaai dena","शुभकामनाएँ देना, बधाई देना",शुभेच्छा देणे,શુભેચ્છા આપવી
+chat,2,6,talk,verb,💬,to talk in a friendly way,The ladies {chat} on the terrace every evening.,I {chat} with my cousin on the phone.,,"gappein maarna, baatein karna","गप्पें मारना, बातें करना",गप्पा मारणे,"ગપ્પાં મારવાં, વાતો કરવી"
+bow,2,2,actions,verb,🙇,to bend your head to show respect,We {bow} to our elders to show respect.,The actors {bowed} at the end.,,"pranaam karna, sir jhukaana","प्रणाम करना, सिर झुकाना","नमस्कार करणे, मान झुकवणे","નમન કરવું, નમવું"
+wink,2,2,body,verb,😉,to close one eye quickly,My uncle {winks} at me and laughs.,Can you {wink} with your left eye?,,aankh maarna,आँख मारना,डोळा मारणे,આંખ મારવી
+crawl,2,2,actions,verb,👶,to move on hands and knees,My baby brother can {crawl} now.,Ants {crawl} on the kitchen floor.,,"ghutnon ke bal chalna, rengna","घुटनों के बल चलना, रेंगना",रांगणे,"ભાંખોડિયાં ભરવાં, ઘૂંટણિયે ચાલવું"
+row,2,9,fun,verb,🚣,to move a boat with long sticks,The boatman {rows} us across the river.,We {rowed} the boat on the lake.,,"naav khena, chappu chalaana","नाव खेना, चप्पू चलाना",वल्हवणे,હલેસાં મારવાં
+fetch,2,0,actions,verb,🐕,to go and bring back something,Our dog {fetches} the ball quickly.,Please {fetch} some water from the well.,,le aana,ले आना,"आणणे, घेऊन येणे",લઈ આવવું
+slice,2,1,food,verb,🍞,to cut into thin flat pieces,Mummy {slices} onions for the salad.,Please {slice} the bread for breakfast.,,"tukde karna, kaatna","टुकड़े करना, काटना","चिरणे, काप करणे","ચીરી કરવી, કાપવું"
+heat,2,1,food,verb,♨️,to make something hot,Please {heat} the milk for Dadi.,I {heat} my lunch in the microwave.,,garam karna,गरम करना,गरम करणे,ગરમ કરવું
+dial,2,6,science,verb,☎️,to press numbers to make a phone call,Mummy {dials} Nani's number every evening.,Can you {dial} this number for me?,,"number milaana, dial karna","नंबर मिलाना, डायल करना","नंबर लावणे, डायल करणे","નંબર લગાડવો, ડાયલ કરવું"
+scream,2,3,talk,verb,😱,"to give a loud, high cry because of fear, pain or excitement",My sister {screams} when she sees a lizard.,Don't {scream}. The baby is sleeping.,,"cheekhna, cheekh maarna","चीखना, चीख मारना",किंचाळणे,ચીસ પાડવી
+giggle,2,3,feelings,verb,🤭,"to laugh in a small, silly way",The girls {giggle} at the back of class.,Babies {giggle} when you tickle them.,,khilkhilaana,खिलखिलाना,खुदुखुदु हसणे,ખિલખિલ હસવું
+blink,2,1,body,verb,👁️,to close and open your eyes quickly,The bright light made me {blink}.,Babies {blink} a lot in sunlight.,,palak jhapkaana,पलक झपकाना,"पापणी लवणे, डोळे मिचकावणे","આંખ પટપટાવવી, પાંપણ ઝબકાવવી"
+leave,2,9,actions,verb,🚶,to go away from a place,We {leave} home at seven.,The train {left} on time today.,,"nikalna, chhodna","निकलना, छोड़ना","निघणे, सोडणे","નીકળવું, છોડવું"
+enter,2,9,places,verb,🚪,to come or go into a place,Please {enter} the room quietly.,Children {enter} the school at eight.,,"andar aana, pravesh karna","अंदर आना, प्रवेश करना","आत येणे, प्रवेश करणे","અંદર આવવું, પ્રવેશ કરવો"
+land,2,9,places,verb,🛬,to come down from the air,Our plane will {land} in Delhi soon.,The bird {landed} on the wall.,,utarna,उतरना,उतरणे,ઊતરવું
+whistle,2,0,fun,verb,😗,to make a high sound by blowing air,My brother {whistles} old film songs.,The cooker {whistles} three times.,,seeti bajaana,सीटी बजाना,शिट्टी वाजवणे,સીટી વગાડવી
+act,2,4,fun,verb,🎬,"to play a part in a play, film or TV show",Riya will {act} in the school play.,My cousin {acts} in TV serials.,,"abhinay karna, acting karna","अभिनय करना, एक्टिंग करना",अभिनय करणे,અભિનય કરવો
+untie,2,1,actions,verb,👟,to undo a knot or a rope that ties something,Please {untie} the dog now.,I can't {untie} this knot.,,"kholna, gaanth kholna","खोलना, गाँठ खोलना","सोडणे, गाठ सोडणे","છોડવું, ગાંઠ ખોલવી"
+unpack,2,9,home,verb,🧳,to take things out of a bag,We {unpack} our bags after the trip.,Please {unpack} the shopping bags.,,saamaan nikaalna,सामान निकालना,सामान काढणे,સામાન કાઢવો
+chase,2,8,actions,verb,🏃,to run after something to catch it,Our dog {chases} the cats away.,Kids {chase} each other in the playground.,,"peechha karna, daudaana","पीछा करना, दौड़ाना",पाठलाग करणे,પીછો કરવો
+relax,2,1,body,verb,🛋️,to rest and feel calm,Papa {relaxes} after work with tea.,Sit down and {relax} for a while.,,aaraam karna,आराम करना,आराम करणे,આરામ કરવો
+understand,2,4,mind,verb,🧐,to know what something means,I don't {understand} this sum.,Grandpa {understands} English very well.,,samajhna,समझना,समजणे,સમજવું
+sharpen,2,4,home,verb,✏️,"to make a pencil, knife or other thing sharp",Please {sharpen} your pencil before the test.,Raju {sharpens} his pencil every day.,,"chheelna, dhaar lagaana","छीलना, धार लगाना","टोक करणे, धार लावणे","છોલવું, અણી કાઢવી"
+bark,2,8,animals,verb,🐶,to make the sound a dog makes,Our dog {barks} at the postman.,The street dogs {bark} all night.,,bhaunkna,भौंकना,भुंकणे,ભસવું
+buzz,2,8,animals,verb,🐝,to make the sound of a bee,Bees {buzz} around the flowers.,A mosquito is {buzzing} near my ear.,,bhinbhinaana,भिनभिनाना,भुणभुणणे,"ગુંજવું, ગણગણવું"
+press,2,0,actions,verb,👆,to push something with your finger,Please {press} the lift button.,Just {press} this switch for the fan.,,dabaana,दबाना,दाबणे,દબાવવું
+kneel,2,2,actions,verb,🙏,to go down on your knees,I {kneel} to tie my shoelace.,Grandma cannot {kneel} because of her knees.,,ghutnon ke bal baithna,घुटनों के बल बैठना,गुडघे टेकणे,ઘૂંટણિયે બેસવું
+add,2,4,science,verb,➕,to put numbers together,Can you {add} five and seven?,Children {add} numbers in maths class.,,jodna,जोड़ना,बेरीज करणे,સરવાળો કરવો
+believe,2,3,mind,verb,💭,to think something is true,I {believe} my friend's story.,Do you {believe} in ghosts?,,"vishwaas karna, yakeen karna","विश्वास करना, यक़ीन करना",विश्वास ठेवणे,"વિશ્વાસ કરવો, માનવું"
+burn,2,1,body,verb,🔥,to hurt with fire or something hot,"Be careful, the iron will {burn} you.",Dadi {burned} her finger on the tawa.,,"jalna, jalaana","जलना, जलाना","भाजणे, पोळणे","દઝાડવું, દાઝવું"
+cost,2,5,money,verb,💸,to have a price,This pen {costs} ten rupees.,How much does the mango {cost}?,,"keemat hona, daam hona","क़ीमत होना, दाम होना",किंमत असणे,કિંમત હોવી
+die,2,8,body,verb,🥀,to stop living,Plants {die} without water.,Our old tree {died} last summer.,,marna,मरना,मरणे,"મરવું, મૃત્યુ પામવું"
+happen,2,0,time,verb,❗,to take place,What {happened} at school today?,Accidents {happen} on wet roads.,,"hona, ghatna","होना, घटना",घडणे,"બનવું, થવું"
+keep,2,0,time,verb,🗃️,to have something for a long time,You can {keep} this book.,I {keep} my toys in a box.,,rakhna,रखना,ठेवणे,રાખવું
+own,2,5,money,verb,🏡,to have something that is yours,My uncle {owns} a small shop.,Do you {own} a bicycle?,,maalik hona,मालिक होना,मालक असणे,માલિક હોવું
+rise,2,8,nature,verb,🌅,to go up,The sun {rises} in the east.,Prices {rise} before Diwali.,,"ugna, upar uthna","उगना, ऊपर उठना","उगवणे, वर येणे","ઊગવું, ઉપર ચડવું"
+tickle,2,2,fun,verb,😆,to touch lightly to make someone laugh,My brother {tickles} me in the morning.,"Don't {tickle} me, please!",,gudgudi karna,गुदगुदी करना,गुदगुल्या करणे,ગલીપચી કરવી
+bounce,2,0,actions,verb,🏀,to hit the ground and jump up,The ball {bounces} on the floor.,Kids {bounce} on the bed.,,"uchhalna, tappa khaana","उछलना, टप्पा खाना","उसळणे, टप्पा पडणे","ઊછળવું, ટપ્પો પડવો"
+beg,2,2,money,verb,🥺,"to ask for something very strongly, or to ask people for money or food",An old man {begs} near the station.,My sister {begged} Papa for a new phone.,,"gidgidaana, bheekh maangna","गिड़गिड़ाना, भीख माँगना","विनवणी करणे, भीक मागणे","આજીજી કરવી, ભીખ માગવી"
+drag,2,0,actions,verb,🛷,to pull something heavy along the ground,I {drag} my heavy bag to school.,Please don't {drag} the chair.,,ghaseetna,घसीटना,"ओढत नेणे, फरफटत नेणे",ઢસડવું
+lean,2,0,actions,verb,🧱,to rest your body against something,Don't {lean} on the wet wall.,Grandpa {leans} on his walking stick.,,"tek lagaana, jhukna","टेक लगाना, झुकना","टेकणे, रेलणे","ટેકો લેવો, ઝૂકવું"
+pinch,2,2,body,verb,😣,to press skin hard between fingers,My brother {pinches} me for fun.,Don't {pinch} your little sister!,,chikoti kaatna,चिकोटी काटना,चिमटा काढणे,ચીંટિયો ભરવો
+splash,2,8,actions,verb,💦,to make water fly about,Kids {splash} in the rain puddles.,Don't {splash} water on me!,,"chhapchhap karna, chheente udaana","छपछप करना, छींटे उड़ाना",पाणी उडवणे,છાંટા ઉડાડવા
+wander,2,9,actions,verb,🚶,to walk around with no plan,Cows {wander} on the village roads.,We {wandered} in the market all evening.,,"ghoomna, bhatakna","घूमना, भटकना","भटकणे, फिरणे","ભટકવું, રખડવું"
+depend,2,2,mind,verb,🔗,to need someone or something for help,Babies {depend} on their mothers.,Farmers {depend} on the rain.,,nirbhar hona,निर्भर होना,अवलंबून असणे,આધાર રાખવો
+honk,2,9,places,verb,🚗,to make a car horn sound,Drivers {honk} a lot in Mumbai.,Please don't {honk} near the hospital.,,horn bajaana,हॉर्न बजाना,हॉर्न वाजवणे,હોર્ન વગાડવું
+unlock,2,1,home,verb,🔓,to open with a key,Papa {unlocks} the shop at nine.,Please {unlock} the gate for me.,,taala kholna,ताला खोलना,कुलूप उघडणे,તાળું ખોલવું
+continue,2,0,time,verb,⏩,to keep doing something,Please {continue} reading the story.,The rain {continued} all night.,,jaari rakhna,जारी रखना,चालू ठेवणे,ચાલુ રાખવું
+knit,2,1,home,verb,🧶,to make clothes from wool with needles,Nani {knits} sweaters for us every winter.,My aunt is {knitting} a red scarf.,,bunna,बुनना,विणणे,ગૂંથવું
+accept,2,5,talk,verb,✅,to take something that is given,Please {accept} this small gift.,This shop {accepts} UPI payments.,,"sweekaar karna, lena","स्वीकार करना, लेना",स्वीकारणे,સ્વીકારવું
+cancel,2,9,talk,verb,❌,to say something will not happen,They {cancelled} the match because of rain.,Please don't {cancel} our picnic.,canceled,"radd karna, cancel karna","रद्द करना, कैंसल करना",रद्द करणे,રદ કરવું
+become,2,0,time,verb,🦋,to start to be something,I want to {become} a doctor.,The sky {becomes} dark at seven.,,"banna, ho jaana","बनना, हो जाना","होणे, बनणे","બનવું, થવું"
+slip,2,0,actions,verb,🍌,"to slide by accident on a wet or smooth surface, and sometimes fall","Be careful, don't {slip} on the wet floor.",Grandpa {slipped} in the bathroom.,,phisalna,फिसलना,घसरणे,લપસવું
+dive,2,8,fun,verb,🏊,to jump into water head first,The boys {dive} into the village pond.,Can you {dive} into the pool?,,"dubki lagaana, gota lagaana","डुबकी लगाना, गोता लगाना","सूर मारणे, बुडी मारणे",ડૂબકી મારવી
+load,2,5,work,verb,🚚,to put things into a truck or car,Workers {load} sacks onto the truck.,Help me {load} the bags in the car.,,"laadna, saamaan chadhaana","लादना, सामान चढ़ाना","माल भरणे, सामान चढवणे","ભરવું, લાદવું"
+click,2,4,science,verb,🖱️,to press a button on a computer mouse,Please {click} on this blue button.,Just {click} here to start the game.,,click karna,क्लिक करना,क्लिक करणे,ક્લિક કરવું
+burst,2,0,actions,verb,🎈,to break open suddenly,The balloon {burst} with a loud bang.,A balloon {burst} at the Diwali party.,,"phatna, phootna","फटना, फूटना",फुटणे,"ફૂટવું, ફાટવું"
+attack,2,8,actions,verb,🐊,to try to hurt someone,Street dogs sometimes {attack} small children.,A monkey {attacked} the boy and took his food.,,hamla karna,हमला करना,हल्ला करणे,હુમલો કરવો
+grab,2,0,actions,verb,✊,to take something quickly and roughly,Monkeys {grab} bananas from tourists.,"It's raining, so {grab} an umbrella.",,"jhapatna, chheenna","झपटना, छीनना","हिसकावणे, पटकन पकडणे","ઝૂંટવવું, ઝડપથી પકડવું"
+roar,2,8,animals,verb,🦁,"to make a very loud, deep sound, like a lion",Lions {roar} at the zoo.,The crowd {roared} when Virat hit a six.,,dahaadna,दहाड़ना,डरकाळी फोडणे,"ગર્જના કરવી, ત્રાડ પાડવી"
+lay,2,8,animals,verb,🥚,to make an egg come out,Our hens {lay} eggs every day.,The bird {lays} eggs in a nest.,,anda dena,अंडा देना,अंडे घालणे,ઈંડું મૂકવું
+flow,2,8,nature,verb,🏞️,to move along like water,The Ganga {flows} through many cities.,Water {flows} down the hill.,,behna,बहना,वाहणे,વહેવું
+crash,2,9,places,verb,💥,to hit something hard while moving,Two bikes {crashed} on the highway.,Slow down or you'll {crash}.,,takraana,टकराना,"धडकणे, आपटणे",અથડાવું
+appear,2,0,time,verb,✨,to start to be seen,Stars {appear} in the sky at night.,A rainbow {appeared} after the rain.,,"dikhna, dikhaai dena","दिखना, दिखाई देना",दिसणे,દેખાવું
+offer,2,2,talk,verb,🍬,to ask if someone wants something,Aunty {offers} tea to every guest.,He {offered} me his seat on the bus.,,"pesh karna, offer karna","पेश करना, ऑफ़र करना",देऊ करणे,"ધરવું, આપવાનું કહેવું"
+pretend,2,3,mind,verb,🎭,to act like something is true,My brother {pretends} to be asleep.,Let's {pretend} we are on a train.,,"naatak karna, bahaana karna","नाटक करना, बहाना करना","नाटक करणे, सोंग करणे","ઢોંગ કરવો, નાટક કરવું"
+glow,2,0,describe,verb,🕯️,to give out soft light,Diyas {glow} in every house at Diwali.,The moon {glows} softly at night.,,"jagmagaana, chamakna","जगमगाना, चमकना","उजळणे, लखलखणे",ઝળહળવું
+beat,2,0,fun,verb,🥇,to win against someone,India {beat} Australia in the final.,Can you {beat} me at chess?,,haraana,हराना,हरवणे,હરાવવું
+graze,2,8,animals,verb,🐄,to eat grass in a field,Cows {graze} near the village pond.,Goats {graze} on the hill all day.,,charna,चरना,चरणे,ચરવું
+sting,2,8,animals,verb,🦂,to hurt with a sharp point,Bees {sting} if you disturb them.,"Be careful, that insect can {sting}.",,dank maarna,डंक मारना,डंख मारणे,ડંખ મારવો
+hiss,2,8,animals,verb,🐍,to make a sound like a snake,The snake {hissed} at the farmer.,Our cat {hisses} at strange dogs.,,phuphkaarna,फुफकारना,फुत्कार करणे,ફૂંફાડો મારવો
+rob,2,2,society,verb,🏦,to steal money or things from someone,Thieves {robbed} the bank at night.,Two men tried to {rob} the shop.,,lootna,लूटना,लुटणे,લૂંટવું
+yell,2,6,talk,verb,📣,to shout very loudly,Don't {yell} at your little brother.,The fans {yelled} when India won.,,chillaana,चिल्लाना,ओरडणे,"બૂમ પાડવી, રાડ પાડવી"
+drip,2,1,nature,verb,💧,to fall in small drops,Water {drips} from the old tap.,The roof {drips} when it rains.,,tapakna,टपकना,"ठिबकणे, गळणे",ટપકવું
+bury,2,8,actions,verb,🦴,to put something under the ground,Our dog {buries} bones in the garden.,Squirrels {bury} nuts in the ground.,,"gaadna, dafnaana","गाड़ना, दफ़नाना",पुरणे,દાટવું
+spit,2,0,body,verb,🚫,to push liquid or food out of your mouth,Please don't {spit} on the road.,People {spit} paan on the walls.,,thookna,थूकना,थुंकणे,થૂંકવું
+rat,2,8,animals,noun,🐀,"an animal like a big mouse, often seen near drains",A {rat} ran into the kitchen.,The {rats} ate the rice in the store room.,,chooha,चूहा,उंदीर,ઉંદર
+pigeon,2,8,animals,noun,🕊️,a grey bird often seen in towns and cities,A {pigeon} sits on our window.,Children feed grains to the {pigeons}.,,kabootar,कबूतर,कबूतर,કબૂતર
+sparrow,2,8,animals,noun,🐦,a small brown bird,A {sparrow} is drinking water from the bowl.,We see fewer {sparrows} in cities now.,,"gauraiya, chidiya","गौरैया, चिड़िया",चिमणी,ચકલી
+squirrel,2,8,animals,noun,🐿️,a small animal with a long bushy tail that climbs trees,A {squirrel} runs up the mango tree.,The {squirrels} eat nuts in the park.,,gilehri,गिलहरी,खार,ખિસકોલી
+kitten,2,8,animals,noun,🐈,a young cat,The {kitten} plays with a ball of wool.,Our cat had three {kittens}.,,billi ka bachcha,बिल्ली का बच्चा,मांजरीचे पिल्लू,બિલાડીનું બચ્ચું
+calf,2,8,animals,noun,🐄,a young cow or buffalo,The {calf} drinks milk from its mother.,Two {calves} are sleeping in the shed.,,bachhda,बछड़ा,वासरू,વાછરડું
+bull,2,8,animals,noun,🐂,a male animal of the cow family,The farmer uses a {bull} to plough the field.,Two {bulls} pull the cart.,,"saand, bail","साँड, बैल",बैल,"બળદ, આખલો"
+worm,2,8,animals,noun,🐛,"a small, long, soft animal with no legs that lives in soil",The bird pulls a {worm} out of the mud.,"After the rain, many {worms} come out.",,"keeda, kenchua","कीड़ा, केंचुआ","किडा, गांडूळ","કીડો, અળસિયું"
+cockroach,2,8,animals,noun,🦗,a brown insect found in kitchens and drains,There is a {cockroach} near the sink.,"Keep food covered, or {cockroaches} will come.",,"cockroach, tilchatta","कॉकरोच, तिलचट्टा",झुरळ,વંદો
+tail,2,8,animals,noun,🐕,the long part at the back of an animal's body,The dog wags its {tail}.,Monkeys have long {tails}.,,poonchh,पूँछ,शेपूट,પૂંછડી
+wing,2,8,animals,noun,🦅,the part of a bird or insect that it uses to fly,The bird opens its {wings} and flies.,A butterfly has colourful {wings}.,,pankh,पंख,पंख,પાંખ
+twin,2,2,family,noun,👯,one of two children born to the same mother at the same time,Riya and Diya are {twins}.,I have a {twin} brother.,,judwaan,जुड़वाँ,"जुळा, जुळे","જોડિયું, જોડિયા"
+grandson,2,2,family,noun,👦,the son of your son or daughter,Dadi tells stories to her {grandson}.,My grandfather has four {grandsons}.,,"pota, naati","पोता, नाती",नातू,"પૌત્ર, દોહિત્ર"
+granddaughter,2,2,family,noun,👧,the daughter of your son or daughter,Nana is proud of his {granddaughter}.,Their {granddaughters} visit them every summer.,,"poti, naatin","पोती, नातिन",नात,"પૌત્રી, દોહિત્રી"
+member,2,2,family,noun,👨‍👩‍👧,a person who belongs to a family or group,There are five {members} in my family.,She is a {member} of the school team.,,sadasya,सदस्य,सदस्य,સભ્ય
+care,2,2,family,noun,🤗,looking after someone so they are safe and well,Babies need a lot of {care}.,Please take {care} of your grandmother.,,dekhbhaal,देखभाल,"काळजी, देखभाल","કાળજી, સંભાળ"
+cricket,2,0,fun,noun,🏏,a game played with a bat and ball by two teams of eleven,We play {cricket} in the lane every evening.,Everyone watched the {cricket} match on TV.,,cricket,क्रिकेट,क्रिकेट,ક્રિકેટ
+chess,2,0,fun,noun,♟️,a board game for two players who move pieces to trap the king,My grandfather taught me {chess}.,Let's play {chess} after dinner.,,shatranj,शतरंज,बुद्धिबळ,શતરંજ
+cartoon,2,0,fun,noun,📺,a funny film or drawing with made-up characters,My little brother watches {cartoons} every morning.,This {cartoon} is about a clever monkey.,,cartoon,कार्टून,कार्टून,કાર્ટૂન
+joke,2,0,fun,noun,😂,something you say to make people laugh,Papa told a funny {joke} at dinner.,My friend knows many {jokes}.,,"chutkula, mazaak","चुटकुला, मज़ाक","विनोद, चुटका","ટુચકો, મજાક"
+magic,2,0,fun,noun,🎩,"tricks that seem impossible, done to surprise people",The man showed us a {magic} trick with a coin.,Children love {magic} shows.,,jaadoo,जादू,जादू,જાદુ
+battery,2,7,science,noun,🔋,a small object that stores electricity and gives power to things like phones and torches,My phone {battery} is low.,The toy car needs two new {batteries}.,,battery,बैटरी,बॅटरी,બેટરી
+machine,2,7,science,noun,⚙️,a thing with moving parts that does work for people,The washing {machine} is very noisy.,Farmers use {machines} to cut the wheat.,,"machine, yantra","मशीन, यंत्र","यंत्र, मशीन","મશીન, યંત્ર"
+magnet,2,7,science,noun,🧲,a piece of metal that pulls iron things towards it,The {magnet} picked up all the pins.,We stuck the paper on the fridge with a {magnet}.,,chumbak,चुंबक,लोहचुंबक,ચુંબક
+metal,2,7,science,noun,🔩,"a hard material such as iron, gold or steel",This spoon is made of {metal}.,Gold and silver are costly {metals}.,,dhaatu,धातु,धातू,ધાતુ
+plastic,2,7,science,noun,🧴,"a light, strong material made in factories, used for bottles, bags and toys",This bottle is made of {plastic}.,Please do not throw {plastic} in the river.,,plastic,प्लास्टिक,प्लास्टिक,પ્લાસ્ટિક
+wire,2,7,science,noun,🔌,"a long thin piece of metal, often used to carry electricity",Don't touch the broken {wire}.,The {wires} behind the TV are messy.,,taar,तार,तार,તાર
+screen,2,7,science,noun,📱,"the flat glass part of a phone, TV or computer where you see pictures and words",The phone {screen} is cracked.,Don't sit too close to the TV {screen}.,,"screen, parda","स्क्रीन, परदा","स्क्रीन, पडदा","સ્ક્રીન, પડદો"
+internet,2,7,science,noun,🌐,the system that connects computers and phones around the world,I use the {internet} to read the news.,The {internet} is slow today.,,internet,इंटरनेट,इंटरनेट,ઇન્ટરનેટ
+rule,2,7,society,noun,📏,something that tells people what they must or must not do,Our school has a {rule} about wearing the uniform.,Please follow the {rules} of the game.,,niyam,नियम,नियम,નિયમ
+leader,2,7,society,noun,🧭,a person who guides or is in charge of a group,Riya is the {leader} of our team.,A good {leader} listens to everyone.,,"neta, mukhiya","नेता, मुखिया","नेता, प्रमुख","નેતા, આગેવાન"
+law,2,7,society,noun,⚖️,a rule made by the government that everyone must follow,It is against the {law} to drive without a licence.,New traffic {laws} started this year.,,kaanoon,क़ानून,कायदा,કાયદો
+news,2,7,society,noun,📰,information about things that have just happened,Papa watches the {news} every night.,I have good {news} for you!,,"khabar, samachaar","ख़बर, समाचार",बातमी,સમાચાર
+safety,2,7,society,noun,⛑️,being safe from danger or harm,Wear a helmet for your {safety}.,The guard looks after the {safety} of the building.,,suraksha,सुरक्षा,सुरक्षा,સલામતી
+worker,2,5,work,noun,👷,"a person who does a job, often with their hands or in a factory",The {workers} are building a new road.,My uncle is a factory {worker}.,,"mazdoor, kaamgaar","मज़दूर, कामगार",कामगार,કામદાર
+carpenter,2,5,work,noun,🔨,a person whose job is to make and fix things made of wood,The {carpenter} made a new table.,We called a {carpenter} to fix the door.,,badhai,बढ़ई,सुतार,સુથાર
+plumber,2,5,work,noun,🔧,a person whose job is to fix water pipes and taps,The {plumber} fixed the leaking tap.,We need a {plumber} for the bathroom.,,"plumber, nalsaaz","प्लंबर, नलसाज़",प्लंबर,પ્લમ્બર
+electrician,2,5,work,noun,💡,"a person whose job is to fix wires, lights and other electric things",The {electrician} fixed the fan.,Call an {electrician}. The light is not working.,,"electrician, bijli mistri","इलेक्ट्रीशियन, बिजली मिस्त्री",इलेक्ट्रिशियन,ઇલેક્ટ્રિશિયન
+guard,2,5,work,noun,💂,a person whose job is to protect a place or people,The {guard} opens the gate for us.,There are two {guards} at the bank.,,"chaukidaar, guard","चौकीदार, गार्ड",पहारेकरी,ચોકીદાર
+mechanic,2,5,work,noun,🧰,"a person whose job is to repair cars, bikes and machines",The {mechanic} fixed our scooter.,My cousin works as a {mechanic}.,,"mistri, mechanic","मिस्त्री, मैकेनिक",मेकॅनिक,મિકેનિક
+painter,2,5,work,noun,🎨,"a person who paints pictures, or whose job is to paint walls and houses",The {painter} is painting our house blue.,She is a famous {painter}.,,"rangsaaz, chitrakaar","रंगसाज़, चित्रकार","रंगारी, चित्रकार","રંગારો, ચિત્રકાર"
+sound,2,7,science,noun,🔊,something that you hear,I heard a strange {sound} outside.,Some animals can hear very soft {sounds}.,,"aawaaz, dhvani","आवाज़, ध्वनि","आवाज, ध्वनी","અવાજ, ધ્વનિ"
+police,2,7,society,noun,👮,the people whose job is to keep order and make sure people obey the law,The {police} caught the thief.,Call the {police} if you see a fight.,,police,पुलिस,पोलीस,પોલીસ
+thief,2,7,society,noun,🦹,a person who steals things,A {thief} took my bicycle.,The {thieves} ran away at night.,,chor,चोर,चोर,ચોર
+visitor,2,7,society,noun,🚶,a person who comes to see a person or a place,We have {visitors} at home today.,Many {visitors} come to see the Taj Mahal.,,"mehmaan, aagantuk","मेहमान, आगंतुक",पाहुणा,"મુલાકાતી, મહેમાન"
+purse,2,5,money,noun,👛,a small bag for keeping money,Mummy keeps coins in her {purse}.,I lost my {purse} in the market.,,"batua, purse","बटुआ, पर्स",पर्स,પર્સ
+note,2,5,money,noun,💵,"a piece of paper money; also, a short written message",He paid with a hundred-rupee {note}.,Mummy left a {note} on the table for me.,,note,नोट,नोट,નોટ
+tip,2,5,money,noun,💵,"a small amount of extra money you give someone, like a waiter, for good service",Papa left a {tip} for the waiter.,The driver smiled when we gave him a {tip}.,,"tip, bakhshish","टिप, बख़्शीश",टिप,"ટિપ, બક્ષિસ"
+sale,2,5,money,noun,🏷️,"a time when a shop sells things at lower prices; also, the act of selling something",There is a big {sale} at the cloth shop.,This house is for {sale}.,,"sale, bikri","सेल, बिक्री","सेल, विक्री","સેલ, વેચાણ"
+savings,2,5,money,noun,🐷,money that you keep and do not spend,She bought a cycle with her {savings}.,Keep your {savings} in a bank.,,bachat,बचत,बचत,બચત
+shopping,2,5,money,noun,🛍️,the activity of going to shops to buy things,Mummy goes {shopping} on Sundays.,I don't like {shopping} in crowded markets.,,"kharidaari, shopping",ख़रीदारी,खरेदी,ખરીદી
+counter,2,5,money,noun,🏪,a long table in a shop or bank where you pay or are served,Please pay at the {counter}.,There was a long line at the ticket {counter}.,,counter,काउंटर,काउंटर,કાઉન્ટર
+gardener,2,5,work,noun,👨‍🌾,a person whose job is to look after a garden,The {gardener} waters the plants every morning.,Our school {gardener} grows roses.,,maali,माली,माळी,માળી
+potter,2,5,work,noun,🏺,a person who makes pots and other things from clay,The {potter} makes clay pots on a wheel.,We bought diyas from a {potter}.,,kumhaar,कुम्हार,कुंभार,કુંભાર
+fisherman,2,5,work,noun,🎣,a person who catches fish as a job,The {fisherman} goes to sea in a small boat.,The {fishermen} sell fish at the market.,,machhuaara,मछुआरा,"मच्छीमार, कोळी",માછીમાર
+toddler,2,2,family,noun,🧒,a young child who is just learning to walk,The {toddler} holds his mother's hand.,Most {toddlers} love to play with water.,,chhota bachcha,छोटा बच्चा,लहान मूल,નાનું બાળક
+grandchild,2,2,family,noun,👵,the child of your son or daughter,Dadi loves to play with her {grandchild}.,They have five {grandchildren}.,,"pota-poti, naati-naatin","पोता-पोती, नाती-नातिन",नातवंड,પૌત્ર-પૌત્રી
+newborn,2,2,family,noun,👶,a baby that was born only a few days or weeks ago,The {newborn} sleeps most of the day.,Doctors check every {newborn} carefully.,,navjaat shishu,नवजात शिशु,नवजात बाळ,નવજાત બાળક
+adult,2,2,family,noun,🧑,a person who is fully grown,Children must come with an {adult}.,The ticket costs more for {adults}.,,"vayask, bada","वयस्क, बड़ा",प्रौढ,પુખ્ત
+birth,2,2,family,noun,🍼,the time when a baby comes out of its mother's body,What is your date of {birth}?,The {birth} of my baby sister made us very happy.,,janm,जन्म,जन्म,જન્મ
+raise,2,2,family,verb,🤱,"to look after a child until it grows up; also, to lift something up",My grandparents {raised} me in the village.,Please {raise} your hand if you know the answer.,,"paalna-posna, uthaana","पालना-पोसना, उठाना","वाढवणे, वर करणे","ઉછેરવું, ઊંચું કરવું"
+word,2,6,talk,noun,🔤,a sound or group of letters that has a meaning,How do you spell this {word}?,I learned ten new {words} today.,,shabd,शब्द,शब्द,શબ્દ
+secret,2,6,talk,noun,🤫,something that you keep hidden and do not tell others,Can you keep a {secret}?,She told me a {secret} about the party.,,"raaz, rahasya","राज़, रहस्य",गुपित,રહસ્ય
+language,2,6,talk,noun,🗣️,the words that people of a country or group speak and write,Hindi is my first {language}.,My uncle speaks four {languages}.,,bhaasha,भाषा,भाषा,ભાષા
+memory,2,3,mind,noun,💭,"the ability to remember things; also, something you remember",My grandfather has a very good {memory}.,I have happy {memories} of my school trip.,,"yaaddaasht, yaad","याददाश्त, याद","स्मरणशक्ती, आठवण","યાદશક્તિ, યાદ"
+reason,2,3,mind,noun,💡,why something happens or why someone does something,Why are you late? Tell me the {reason}.,There are many {reasons} to eat fruit.,,"kaaran, vajah","कारण, वजह",कारण,કારણ
+fact,2,3,mind,noun,📌,something that is true,It is a {fact} that the earth goes around the sun.,Check the {facts} before you share a message.,,"tathya, sach","तथ्य, सच","तथ्य, वस्तुस्थिती","હકીકત, તથ્ય"
+confuse,2,3,mind,verb,😕,to make someone unsure or unable to understand,These long sums {confuse} me.,"The two roads look the same, and they {confused} us.",,uljhaana,"उलझाना, भ्रमित करना",गोंधळवणे,ગૂંચવવું
+attention,2,3,mind,noun,👀,"the act of watching, listening or thinking carefully",Please pay {attention} in class.,The loud noise caught everyone's {attention}.,,dhyaan,ध्यान,लक्ष,ધ્યાન
+clue,2,3,mind,noun,🔍,something that helps you find the answer to a question or puzzle,Give me a {clue} to solve the riddle.,The police found a {clue} near the door.,,"suraag, sanket","सुराग़, संकेत","सुगावा, संकेत","સંકેત, કડી"
+brain,2,3,mind,noun,🧠,the part inside your head that you think and feel with,The {brain} controls the whole body.,Reading is good exercise for your {brain}.,,dimaag,"दिमाग़, मस्तिष्क",मेंदू,મગજ
+giraffe,2,8,animals,noun,🦒,a tall African animal with a very long neck and long legs,The {giraffe} ate leaves from the top of the tree.,We saw two {giraffes} at the zoo.,,jiraaf,जिराफ़,जिराफ,જિરાફ
+zebra,2,8,animals,noun,🦓,"an African animal like a horse, with black and white stripes",A {zebra} has black and white stripes.,The {zebras} were drinking water at the river.,,zebra,ज़ेबरा,झेब्रा,ઝીબ્રા
+kangaroo,2,8,animals,noun,🦘,an Australian animal that jumps on its strong back legs and carries its baby in a pouch,A {kangaroo} can jump very far.,The baby {kangaroo} sat in its mother's pouch.,,kangaaroo,कंगारू,कांगारू,કાંગારૂ
+whale,2,8,animals,noun,🐋,a very large animal that lives in the sea and breathes air,The blue {whale} is the biggest animal in the world.,We saw a {whale} jump out of the water.,,whale,व्हेल,देवमासा,વ્હેલ
+dolphin,2,8,animals,noun,🐬,a clever sea animal with a long nose that often swims in groups,The {dolphins} jumped near our boat.,A {dolphin} breathes air like we do.,,dolphin,डॉल्फ़िन,डॉल्फिन,ડોલ્ફિન
+shark,2,8,animals,noun,🦈,a large sea fish with sharp teeth,A {shark} has many rows of teeth.,The fishermen saw a {shark} near the boat.,,shark,शार्क,शार्क,શાર્ક
+crab,2,8,animals,noun,🦀,"an animal with a hard shell, ten legs and two big claws, that lives in or near water",A {crab} walks sideways.,We saw small {crabs} on the beach.,,kekda,केकड़ा,खेकडा,કરચલો
+snail,2,8,animals,noun,🐌,"a small, slow animal with a soft body and a round shell on its back",The {snail} moved slowly across the leaf.,"After the rain, {snails} came out in the garden.",,ghongha,घोंघा,गोगलगाय,ગોકળગાય
+penguin,2,8,animals,noun,🐧,a black and white sea bird that cannot fly but swims very well,Most {penguins} live in very cold places.,A {penguin} uses its wings to swim.,,penguin,पेंगुइन,पेंग्विन,પેંગ્વિન
+leopard,2,8,animals,noun,🐆,a big wild cat with yellow fur and black spots,The {leopard} climbed up the tree.,A {leopard} was seen near the village at night.,,tendua,तेंदुआ,बिबट्या,દીપડો

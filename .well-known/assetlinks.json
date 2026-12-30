@@ -1,0 +1,16 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "org.navgurukul.wordpower",
+      "sha256_cert_fingerprints": [
+        "91:6A:61:1A:33:53:89:94:45:7E:F1:C0:A2:4E:3E:27:41:8A:57:6F:5B:47:48:AC:DE:D1:EA:AF:2F:95:AC:08",
+        "64:A3:6A:9E:75:68:5C:CE:A5:06:67:9E:64:E4:1A:E6:AC:95:32:F6:99:67:6E:A0:C0:0A:2C:2B:11:3B:B3:A4",
+        "37:88:70:31:49:93:EC:B4:33:D1:A5:22:84:78:37:75:65:45:67:E2:65:5D:C2:43:4B:CD:85:0F:B3:7E:00:ED"
+      ]
+    }
+  }
+]

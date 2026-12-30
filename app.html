@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Word Power: practise English words</title>
+  <meta name="description" content="Free English vocabulary practice from NavGurukul. Learn 2,600+ English words by topic, with meanings in Hindi, Hinglish, Marathi and Gujarati. No sign-up, no ads.">
+  <meta name="theme-color" content="#F3F9EB">
+  <link rel="icon" href="icon.png">
+  <meta name="robots" content="noindex">
+  <meta property="og:title" content="Word Power: English words that stay with you">
+  <meta property="og:description" content="Free English vocabulary practice with meanings in your language. No sign-up, no ads.">
+  <meta property="og:image" content="https://vocab.navgurukul.org/icon.png">
+  <script>
+    // The app needs WebAssembly GC (Chrome 119, Safari 18.2, Firefox 120). Ask first, with the smallest module that uses it,
+    // so an old browser gets a message (#stuck) and doesn't download the app for nothing.
+    window.appGc = false;
+    try { appGc = WebAssembly.validate(new Uint8Array([0, 97, 115, 109, 1, 0, 0, 0, 1, 5, 1, 95, 1, 120, 0])); } catch (e) {}
+    // Every file the app needs starts downloading now, all together. Otherwise each is only asked for once the one before
+    // it has arrived and run. The build writes the list here, [path, size in KB]: names and sizes change (build.gradle.kts).
+    window.appParts = [['3c50cec9d72fb893e350.wasm', 1093], ['6e23e5428398b92da386.wasm', 3251], ['composeResources/org.navgurukul.wordpower.resources/font/baloo2_bold.ttf', 24], ['composeResources/org.navgurukul.wordpower.resources/font/baloo2_extrabold.ttf', 23], ['composeResources/org.navgurukul.wordpower.resources/font/synonym_bold.otf', 24], ['composeResources/org.navgurukul.wordpower.resources/font/synonym_medium.otf', 28], ['composeResources/org.navgurukul.wordpower.resources/font/synonym_regular.otf', 28], ['composeResources/org.navgurukul.wordpower.resources/font/synonym_semibold.otf', 29], ['composeResources/org.navgurukul.wordpower.web.resources/files/NotoSansDevanagari-Bold.ttf', 90], ['composeResources/org.navgurukul.wordpower.web.resources/files/NotoSansDevanagari-Regular.ttf', 87], ['composeResources/org.navgurukul.wordpower.web.resources/files/NotoSansGujarati-Bold.ttf', 72], ['composeResources/org.navgurukul.wordpower.web.resources/files/NotoSansGujarati-Regular.ttf', 71], ['content/files.txt', 1], ['content/level-1.csv', 33], ['content/level-2.csv', 41], ['content/level-3.csv', 61], ['content/level-4.csv', 62], ['content/level-5.csv', 78], ['content/levels.csv', 1], ['content/placement.csv', 5], ['content/version.txt', 1], ['wordpower.js', 100]];
+    window.appEarly = {};
+    if (appGc) appParts.forEach(function (p) {
+      var f = p[0];
+      if (/^content\//.test(f)) {
+        var r = appEarly[f] = fetch(f, { cache: 'no-cache' });
+        r.catch(function () {}); // Main.kt asks again
+      } else if (!/\.js$/.test(f)) {
+        var l = document.createElement('link'); l.rel = 'preload'; l.as = 'fetch'; l.crossOrigin = 'anonymous'; l.href = f; document.head.appendChild(l);
+      }
+    });
+  </script>
+  <style>
+    html, body { margin: 0; padding: 0; width: 100%; height: 100%; overflow: hidden; background: #F3F9EB; }
+    /* Ella waits with the learner while the app downloads (Main.kt's hideLoader removes #loading once it draws). */
+    #app { position: fixed; inset: 0; }
+    #loading { position: fixed; inset: 0; z-index: 1; background: #F3F9EB; transition: opacity .2s; display: flex; flex-direction: column; align-items: center; justify-content: center;
+      font: 600 18px system-ui, sans-serif; color: #262626; gap: 10px; text-align: center; padding: 24px; box-sizing: border-box; }
+    #loading .ella { width: 180px; height: auto; overflow: visible; animation: ella-float 4.2s ease-in-out infinite; }
+    #loading .shadow { width: 120px; height: 12px; border-radius: 50%; background: rgba(147, 71, 221, .14); margin-top: -6px;
+      animation: ella-shadow 4.2s ease-in-out infinite; }
+    #loading .eyes { transform-box: fill-box; transform-origin: center; animation: ella-blink 3.9s infinite; }
+    #loading .ear-l, #loading .ear-r { transform-box: fill-box; transform-origin: 50% 90%; animation: ella-ear 1.3s ease-in-out infinite alternate; }
+    #loading .ear-r { animation-direction: alternate-reverse; }
+    #loading .name { font-size: 22px; font-weight: 800; margin-top: 10px; }
+    #loading .line { font-weight: 500; font-size: 15px; color: #555; min-height: 1.4em; transition: opacity .3s; }
+    #loading .bar { width: 200px; height: 8px; border-radius: 4px; background: #E1E8D6; overflow: hidden; margin-top: 4px; }
+    #loading .bar i { display: block; height: 100%; border-radius: 4px; background: #9347DD; transform-origin: 0 50%; transform: scaleX(.03); transition: transform .4s ease-out; }
+    #loading.done { opacity: 0; pointer-events: none; }
+    #loading.stopped .ella, #loading.stopped .shadow { animation: none; }
+    #loading.stopped .line, #loading.stopped .bar, #stuck[hidden], #stuck [hidden] { display: none; }
+    #stuck { max-width: 420px; font-weight: 500; font-size: 16px; line-height: 1.5; }
+    #stuck p { margin: 6px 0; }
+    #stuck a, #stuck button { display: inline-block; margin: 8px 4px; padding: 12px 22px; border: 0; border-radius: 26px; background: #9347DD; color: #fff;
+      font: 600 16px system-ui, sans-serif; text-decoration: none; cursor: pointer; }
+    @keyframes ella-float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-9px); } }
+    @keyframes ella-shadow { 0%, 100% { transform: scaleX(1); opacity: 1; } 50% { transform: scaleX(.82); opacity: .6; } }
+    @keyframes ella-blink { 0%, 92%, 100% { transform: scaleY(1); } 94.5% { transform: scaleY(.1); } }
+    @keyframes ella-ear { from { transform: rotate(-6deg); } to { transform: rotate(6deg); } }
+    @media (prefers-reduced-motion: reduce) { #loading *, #loading { animation: none !important; } }
+  </style>
+</head>
+<body>
+  <div id="app"></div>
+  <div id="loading" role="status" aria-live="polite">
+    <svg class="ella" viewBox="0 -4 200 104" aria-hidden="true">
+      <path class="ear-l" fill="#9347DD" d="M68 30C64 6 78-2 82 10C86 20 82 28 80 32Z"/>
+      <path class="ear-r" fill="#9347DD" d="M132 30C136 6 122-2 118 10C114 20 118 28 120 32Z"/>
+      <path fill="#9347DD" d="M0 100C8 35 50 18 100 18C150 18 192 35 200 100Z"/>
+      <circle cx="74" cy="70" r="7" fill="#FF3181" fill-opacity=".25"/><circle cx="126" cy="70" r="7" fill="#FF3181" fill-opacity=".25"/>
+      <g class="eyes"><circle cx="85.5" cy="56" r="4.1" fill="#262626"/><circle cx="114.5" cy="56" r="4.1" fill="#262626"/>
+        <circle cx="86.7" cy="54.6" r="1.4" fill="#fff"/><circle cx="115.7" cy="54.6" r="1.4" fill="#fff"/></g>
+      <path d="M92 66.6Q100 75.8 108 66.6" fill="none" stroke="#262626" stroke-width="3.3" stroke-linecap="round"/>
+    </svg>
+    <div class="shadow"></div>
+    <div class="name">Word Power</div>
+    <div class="line" id="loading-line">Ella is getting things ready…</div>
+    <div class="bar" id="loading-bar" role="progressbar" aria-label="Loading" aria-valuemin="0" aria-valuemax="100"><i></i></div>
+    <noscript>Word Power needs JavaScript turned on.</noscript>
+    <!-- Shown instead of the bar when the app can't start: an old browser, or a download that failed. -->
+    <div id="stuck" role="alert" hidden>
+      <div id="stuck-old" hidden>
+        <p>Word Power can't run in this browser. Update your browser and open it again. On an iPhone, update iOS.</p>
+        <p lang="hi">यह ऐप इस ब्राउज़र में नहीं चलता। ब्राउज़र अपडेट करके फिर खोलिए।</p>
+        <a href="https://play.google.com/store/apps/details?id=org.navgurukul.wordpower">Get the Android app</a>
+      </div>
+      <div id="stuck-net" hidden>
+        <p>Word Power couldn't load. Check your internet and try again.</p>
+        <p lang="hi">ऐप पूरा नहीं खुला। इंटरनेट देखिए और फिर कोशिश कीजिए।</p>
+        <button onclick="location.reload()">Try again</button>
+      </div>
+    </div>
+  </div>
+  <script>
+    // Ella's lines and the bar while the app downloads. Main.kt's hideLoader ends it, once the first screen is drawn.
+    (function () {
+      var el = document.getElementById('loading-line'), box = document.getElementById('loading'), bar = document.getElementById('loading-bar');
+      var lines = ["Opening your word list…", "Shuffling the practice cards…", "Almost there…"], slow = ["The first visit takes a little longer. Next time it opens fast.", "Still downloading. Keep this page open."], n = -1;
+      var talk = setInterval(function () {
+        if (!document.getElementById('loading') || box.className) return clearInterval(talk);
+        n++;
+        var text = n < lines.length ? lines[n] : slow[((n - lines.length) >> 1) % 2];
+        if (text === el.textContent) return;
+        el.style.opacity = 0;
+        setTimeout(function () { el.textContent = text; el.style.opacity = 1; }, 300);
+      }, 2600);
+      // The bar counts the files that have arrived, by size, and creeps towards the next one in between. The last bit is
+      // the app starting up.
+      var left = appParts.filter(function (p) { return p[1] > 0; }), all = left.reduce(function (s, p) { return s + p[1]; }, 0) || 1, shown = 3;
+      var tick = setInterval(function () {
+        if (!document.getElementById('loading') || box.className) return clearInterval(tick);
+        var got = {};
+        performance.getEntriesByType('resource').forEach(function (r) { got[decodeURI(r.name.split('?')[0])] = 1; });
+        left = left.filter(function (p) { return !got[new URL(p[0], location.href).href]; });
+        var wait = left.reduce(function (s, p) { return s + p[1]; }, 0), done = 90 * (1 - wait / all);
+        shown = Math.max(shown, done) + (Math.min(97, done + 0.85 * 90 * wait / all + 7) - Math.max(shown, done)) * 0.015;
+        bar.firstChild.style.transform = 'scaleX(' + (shown / 100).toFixed(3) + ')';
+        bar.setAttribute('aria-valuenow', Math.round(shown));
+      }, 200);
+    })();
+    // Says why the app can't start.
+    window.appStuck = function (why) {
+      var l = document.getElementById('loading');
+      if (!l || l.className) return;
+      l.className = 'stopped';
+      document.getElementById('stuck').hidden = false;
+      document.getElementById(why === 'old' ? 'stuck-old' : 'stuck-net').hidden = false;
+    };
+  </script>
+  <script>
+    // Usage stats: the "Word Power Web" stream of Word Power's Google Analytics property. The app sends its own
+    // events (WebAnalytics in shared/src/wasmJsMain); a learner who turned stats off in Settings sends nothing.
+    window.GA_ID = 'G-21ZB70NPRD';
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = function () { dataLayer.push(arguments); };
+    try { if (localStorage.getItem('wordpower.analytics') === '0') window['ga-disable-' + GA_ID] = true; } catch (e) {}
+    gtag('js', new Date());
+    gtag('config', GA_ID, { send_page_view: false });
+  </script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-21ZB70NPRD"></script>
+  <script>
+    // Compose 1.11's resource loader (fonts, pictures) copies bytes into a global wasmExports.memory, which Kotlin
+    // 2.5's loader no longer sets: the app module (the one with _start) now imports its memory instead. Point
+    // wasmExports at that memory. Remove when Compose is 1.12 or newer.
+    if (window.WebAssembly) (function () {
+      var s = WebAssembly.instantiateStreaming, i = WebAssembly.instantiate;
+      function keep(imports) {
+        return function (r) {
+          var e = (r && r.instance ? r.instance : r).exports;
+          if (e && e._start) window.wasmExports = { memory: e.memory || (imports && imports.intrinsics && imports.intrinsics.memory) };
+          return r;
+        };
+      }
+      if (s) WebAssembly.instantiateStreaming = function (src, imports) { return s.apply(this, arguments).then(keep(imports)); };
+      WebAssembly.instantiate = function (src, imports) { return i.apply(this, arguments).then(keep(imports)); };
+    })();
+  </script>
+  <script>
+    (function () {
+      if (!appGc) return appStuck('old');
+      // A part of the app that didn't download, or WebAssembly this browser can't read. Other scripts' errors don't count.
+      function failed(e) {
+        var x = e && (e.reason || e.error), W = WebAssembly;
+        if (x instanceof W.CompileError || x instanceof W.LinkError) appStuck('old');
+        else if (e.type === 'unhandledrejection' && x instanceof TypeError) appStuck('net');
+      }
+      window.addEventListener('unhandledrejection', failed);
+      window.addEventListener('error', failed);
+      var b = document.createElement('script');
+      b.src = 'wordpower.js';
+      b.fetchPriority = 'high'; // it starts the rest
+      b.onerror = function () { appStuck('net'); };
+      document.body.appendChild(b);
+    })();
+  </script>
+</body>
+</html>

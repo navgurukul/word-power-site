@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Word Power: learn English words with meanings in Hindi, Marathi and Gujarati</title>
+  <meta name="description" content="Free English vocabulary practice from NavGurukul. Learn 2,600+ useful English words by topic, with meanings in Hindi, Hinglish, Marathi and Gujarati. In your browser or on Android. No sign-up, no ads.">
+  <meta name="theme-color" content="#F3F9EB">
+  <link rel="icon" href="icon.png">
+  <link rel="canonical" href="https://vocab.navgurukul.org/">
+  <meta property="og:title" content="Word Power: English words that stay with you">
+  <meta property="og:description" content="Free English vocabulary practice with meanings in your language. No sign-up, no ads.">
+  <meta property="og:image" content="https://vocab.navgurukul.org/landing/art_hello.webp">
+  <link rel="preload" href="landing/baloo2_extrabold.ttf" as="font" type="font/ttf" crossorigin>
+  <style>
+    /* The landing page: web only. The app itself is app.html (the same screens as the phone app). Colours and fonts
+       follow the app's design tokens (shared/.../ui/Theme.kt). */
+    @font-face { font-family: "Baloo 2"; src: url(landing/baloo2_extrabold.ttf) format("truetype"); font-weight: 800; font-display: swap; }
+    @font-face { font-family: Synonym; src: url(landing/synonym_regular.otf) format("opentype"); font-weight: 400; font-display: swap; }
+    @font-face { font-family: Synonym; src: url(landing/synonym_semibold.otf) format("opentype"); font-weight: 600; font-display: swap; }
+    :root { --purple: #9347DD; --purple-dark: #7E3CBE; --lilac: #EDE2FA; --ink: #262626; --bg: #F3F9EB; --white: #fff;
+      --green: #68B506; --green-text: #3F7A00; --green-wash: #E7F4D6; --sun-wash: #FFF1C9; --orange-wash: #FFE9D4;
+      --orange-text: #A34D00; --blue-wash: #E4ECFB; --blue-text: #3F5FD0; --pink: #FF3181; --card: #F4EEFC; }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; background: var(--bg); color: var(--ink); font: 400 18px/1.55 Synonym, system-ui, sans-serif; }
+    a { color: var(--purple-dark); }
+    h1, h2, h3 { font-family: "Baloo 2", system-ui, sans-serif; font-weight: 800; line-height: 1.1; margin: 0; }
+    h1 { font-size: clamp(38px, 6vw, 64px); }
+    h2 { font-size: clamp(28px, 4vw, 40px); margin-bottom: 12px; }
+    h3 { font-size: 22px; margin-bottom: 6px; }
+    p { margin: 0 0 12px; }
+    .wrap { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
+    section { padding: 64px 0; }
+    .lead { font-size: 20px; max-width: 560px; }
+    .muted { color: #555; }
+
+    header { padding: 18px 0; }
+    header .wrap { display: flex; align-items: center; gap: 12px; }
+    .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--ink);
+      font: 800 24px "Baloo 2", system-ui, sans-serif; }
+    .brand img { width: 40px; height: 40px; border-radius: 10px; }
+    header nav { margin-left: auto; display: flex; gap: 20px; align-items: center; }
+    header nav a.plain { text-decoration: none; color: var(--ink); font-weight: 600; font-size: 16px; }
+
+    .btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 56px; padding: 12px 28px;
+      border-radius: 28px; font: 600 18px Synonym, system-ui, sans-serif; text-decoration: none; cursor: pointer; border: 0;
+      transition: transform .12s ease, background .12s ease; }
+    .btn:hover { transform: translateY(-1px); }
+    .btn:focus-visible { outline: 3px solid var(--pink); outline-offset: 3px; }
+    .btn-primary { background: var(--purple); color: var(--white); box-shadow: 0 4px 0 var(--purple-dark); }
+    .btn-primary:hover { background: var(--purple-dark); }
+    .btn-small { min-height: 44px; padding: 8px 20px; font-size: 16px; box-shadow: 0 3px 0 var(--purple-dark); }
+    .play { background: var(--ink); color: var(--white); border-radius: 14px; padding: 8px 22px 8px 18px; min-height: 60px; }
+    .play svg { width: 26px; height: 26px; flex: none; }
+    .play span { display: flex; flex-direction: column; line-height: 1.1; text-align: left; }
+    .play small { font-size: 12px; letter-spacing: .04em; text-transform: uppercase; opacity: .85; }
+    .play b { font: 800 22px "Baloo 2", system-ui, sans-serif; }
+    .ctas { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; margin: 28px 0 14px; }
+    .android .ctas .play { order: -1; }
+
+    .hero { padding: 24px 0 56px; }
+    .hero .wrap { display: grid; grid-template-columns: 1.1fr .9fr; gap: 40px; align-items: center; }
+    .hero h1 em { font-style: normal; color: var(--purple); }
+    .hero .art { background: var(--white); border-radius: 32px; overflow: hidden; aspect-ratio: 4 / 5; max-height: 520px; justify-self: center; }
+    .hero .art img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .facts { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px; padding: 0; list-style: none; }
+    .facts li { background: var(--white); border-radius: 20px; padding: 6px 14px; font-size: 15px; font-weight: 600; }
+
+    .white { background: var(--white); }
+    .grid { display: grid; gap: 20px; }
+    .g2 { grid-template-columns: repeat(2, 1fr); }
+    .g4 { grid-template-columns: repeat(4, 1fr); }
+    .card .ctas { margin: 16px 0 0; }
+    .g5 { grid-template-columns: repeat(5, 1fr); }
+    .card { background: var(--card); border-radius: 24px; padding: 20px; }
+    .card img { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 16px; background: var(--white); margin-bottom: 14px; }
+    .card p { font-size: 16px; margin: 0; }
+
+    .word { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: center; }
+    .wordcard { background: var(--white); border-radius: 28px; padding: 28px; box-shadow: 0 8px 30px rgba(38, 38, 38, .08); }
+    .wordcard .top { display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap; }
+    .wordcard .w { font: 800 44px "Baloo 2", system-ui, sans-serif; color: var(--purple); }
+    .tag { font-size: 14px; font-weight: 600; background: var(--lilac); border-radius: 12px; padding: 2px 10px; }
+    .tabs { display: flex; gap: 8px; flex-wrap: wrap; margin: 16px 0 10px; }
+    .tabs button { font: 600 15px Synonym, system-ui, sans-serif; border: 2px solid var(--lilac); background: var(--white);
+      color: var(--ink); border-radius: 18px; padding: 6px 14px; cursor: pointer; min-height: 40px; }
+    .tabs button[aria-pressed="true"] { background: var(--purple); border-color: var(--purple); color: var(--white); }
+    .meaning { font-size: 30px; font-weight: 600; min-height: 46px; }
+    .def { color: #444; }
+    .ex { background: var(--green-wash); border-radius: 16px; padding: 12px 16px; margin-top: 10px; font-size: 17px; }
+    .ex b { color: var(--green-text); }
+    .steps { counter-reset: s; list-style: none; padding: 0; margin: 20px 0 0; }
+    .steps li { counter-increment: s; position: relative; padding: 0 0 14px 48px; }
+    .steps li::before { content: counter(s); position: absolute; left: 0; top: 0; width: 34px; height: 34px; border-radius: 50%;
+      background: var(--purple); color: var(--white); font: 800 18px/34px "Baloo 2", system-ui, sans-serif; text-align: center; }
+
+    .level { border-radius: 24px; padding: 20px; }
+    .level .n { font: 800 15px Synonym, system-ui, sans-serif; text-transform: uppercase; letter-spacing: .05em; opacity: .8; }
+    .level p { font-size: 16px; margin: 6px 0 10px; }
+    .level .eg { font-size: 15px; font-weight: 600; }
+    .l1 { background: var(--green-wash); } .l2 { background: var(--sun-wash); } .l3 { background: var(--orange-wash); }
+    .l4 { background: var(--blue-wash); } .l5 { background: var(--lilac); }
+
+    .app { background: var(--purple); color: var(--white); border-radius: 36px; padding: 48px; display: grid;
+      grid-template-columns: 1.2fr .8fr; gap: 32px; align-items: center; }
+    .app h2 { color: var(--white); }
+    .app ul { padding-left: 20px; margin: 12px 0 24px; }
+    .app li { margin-bottom: 6px; }
+    .app .play { background: var(--ink); }
+    .app img { width: 100%; border-radius: 24px; background: var(--white); }
+    .app .alt { color: var(--white); font-weight: 600; margin-left: 6px; }
+
+    .compare { width: 100%; border-collapse: collapse; background: var(--white); border-radius: 20px; overflow: hidden; margin-top: 20px; font-size: 16px; }
+    .compare th, .compare td { padding: 12px 16px; text-align: left; border-bottom: 1px solid #eee; }
+    .compare th { font-weight: 600; background: var(--card); }
+    .compare td.y { color: var(--green-text); font-weight: 600; }
+
+    footer { padding: 40px 0 56px; font-size: 15px; }
+    footer .wrap { display: flex; flex-wrap: wrap; gap: 16px 28px; align-items: center; }
+    footer .sp { margin-left: auto; }
+
+    @media (max-width: 900px) {
+      .hero .wrap, .word, .app { grid-template-columns: 1fr; }
+      .hero .art { max-width: 360px; order: -1; aspect-ratio: 1; }
+      .g4 { grid-template-columns: repeat(2, 1fr); }
+      .g5 { grid-template-columns: repeat(2, 1fr); }
+      .app { padding: 32px 24px; }
+      .app img { max-width: 320px; }
+    }
+    @media (max-width: 560px) {
+      section { padding: 44px 0; }
+      .g2, .g4, .g5 { grid-template-columns: 1fr; }
+      header nav a.plain { display: none; }
+      .brand { font-size: 20px; } .brand img { width: 34px; height: 34px; }
+      .btn { white-space: nowrap; }
+      .hero .art { max-width: 240px; }
+      .ctas .btn { width: 100%; }
+      .card img { aspect-ratio: 16 / 10; }
+    }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .btn { transition: none; } }
+  </style>
+  <script>
+    // Usage stats: the "Word Power Web" stream (G-21ZB70NPRD) of Word Power's Google Analytics property, the same
+    // stream as the app (app.html). A learner who turned stats off in the app's Settings sends nothing here either.
+    window.GA_ID = 'G-21ZB70NPRD';
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = function () { dataLayer.push(arguments); };
+    try { if (localStorage.getItem('wordpower.analytics') === '0') window['ga-disable-' + GA_ID] = true; } catch (e) {}
+    gtag('js', new Date());
+    gtag('config', GA_ID, { page_title: 'Landing' });
+    // A visitor who has already practised in this browser sees "Continue learning"; Android phones see the Play
+    // button first.
+    try { if (localStorage.getItem('wordpower.state')) document.documentElement.className += ' returning'; } catch (e) {}
+    if (/Android/i.test(navigator.userAgent)) document.documentElement.className += ' android';
+  </script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-21ZB70NPRD"></script>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <a class="brand" href="./"><img src="icon.png" alt="">Word Power</a>
+      <nav>
+        <a class="plain" href="#how">How it works</a>
+        <a class="plain" href="#android">Android app</a>
+        <a class="plain" href="#computer">On a computer</a>
+        <a class="btn btn-primary btn-small" href="app.html" data-start="header"><span class="start-label">Start learning</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap">
+        <div>
+          <h1>English words that <em>stay with you</em></h1>
+          <p class="lead" style="margin-top:18px">Learn useful English words with their meanings in Hindi, Hinglish, Marathi or
+            Gujarati. You practise each word until it sticks. A few minutes a day is enough.</p>
+          <div class="ctas">
+            <a class="btn btn-primary" href="app.html" data-start="hero"><span class="start-label">Start learning in the browser</span></a>
+            <a class="btn play" href="https://play.google.com/store/apps/details?id=org.navgurukul.wordpower&amp;referrer=utm_source%3Dvocab.navgurukul.org%26utm_medium%3Dweb%26utm_campaign%3Dlanding" data-play="hero" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M5 3.5v17a1 1 0 0 0 1.5.86l14-8.5a1 1 0 0 0 0-1.72l-14-8.5A1 1 0 0 0 5 3.5z"/></svg>
+              <span><small>Get it on</small><b>Google Play</b></span>
+            </a>
+          </div>
+          <ul class="facts">
+            <li>Free</li><li>No sign-up</li><li>No ads</li><li>2,600+ words</li><li>From NavGurukul</li>
+          </ul>
+        </div>
+        <div class="art"><img src="landing/art_hello.webp" alt="Ella, Word Power's purple guide, with the words hello, try, again and learn" width="720" height="900"></div>
+      </div>
+    </section>
+
+    <section class="white" id="how">
+      <div class="wrap">
+        <h2>How Word Power teaches</h2>
+        <p class="lead muted">Built on what memory research says works, so the words you learn are still there next month.</p>
+        <div class="grid g4" style="margin-top:28px">
+          <div class="card"><img src="landing/art_frequency.webp" alt="" loading="lazy" width="400" height="400">
+            <h3>Useful words first</h3><p>A small set of words makes up most of what you read and hear. You learn those first.</p></div>
+          <div class="card"><img src="landing/art_senses.webp" alt="" loading="lazy" width="400" height="400">
+            <h3>Meaning, sound and sentences</h3><p>Every word comes with its meaning in your language, a simple English definition, and two sentences read aloud.</p></div>
+          <div class="card"><img src="landing/art_practice.webp" alt="" loading="lazy" width="400" height="400">
+            <h3>Remember, don't reread</h3><p>You pull each word out of memory: pick it, fill a gap, type it. It gets harder as the word gets stronger.</p></div>
+          <div class="card"><img src="landing/art_spacing.webp" alt="" loading="lazy" width="400" height="400">
+            <h3>Back just before you forget</h3><p>A word you miss comes back a few cards later. Then after 1 day, 3 days, a week.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap word">
+        <div class="wordcard" aria-label="A sample word from Word Power">
+          <div class="top"><span class="w">kitchen</span><span class="tag">noun</span><span class="tag">home</span></div>
+          <div class="tabs" role="group" aria-label="Meaning in">
+            <button type="button" aria-pressed="true" data-m="रसोई">Hindi</button>
+            <button type="button" aria-pressed="false" data-m="rasoi">Hinglish</button>
+            <button type="button" aria-pressed="false" data-m="स्वयंपाकघर">Marathi</button>
+            <button type="button" aria-pressed="false" data-m="રસોડું">Gujarati</button>
+          </div>
+          <div class="meaning" id="meaning" aria-live="polite">रसोई</div>
+          <p class="def">the room where food is cooked</p>
+          <div class="ex">My mother is cooking in the <b>kitchen</b>.</div>
+          <div class="ex">Our <b>kitchen</b> has a small window.</div>
+        </div>
+        <div>
+          <h2>One word, the way you will meet it</h2>
+          <p class="lead">Words come in everyday topics: home, food, money, work, feelings and more. Each one shows up like this,
+            then you practise it.</p>
+          <ol class="steps">
+            <li>Choose the language you want meanings in.</li>
+            <li>Find your level: pick one, or take a short level test.</li>
+            <li>Your first lesson starts straight away. Your first question comes on the third card.</li>
+          </ol>
+          <div class="ctas"><a class="btn btn-primary" href="app.html" data-start="sample"><span class="start-label">Try your first lesson</span></a></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="white">
+      <div class="wrap">
+        <h2>Five levels, from first words to newspaper English</h2>
+        <p class="lead muted">Start where you are. Not sure? A short level test finds it for you.</p>
+        <div class="grid g5" style="margin-top:28px">
+          <div class="level l1"><div class="n">Level 1</div><h3>Starter</h3><p>First words: short and easy to picture.</p><div class="eg">cat, cup, run, hot</div></div>
+          <div class="level l2"><div class="n">Level 2</div><h3>Basic</h3><p>Common everyday words.</p><div class="eg">kitchen, travel, angry, always</div></div>
+          <div class="level l3"><div class="n">Level 3</div><h3>Everyday</h3><p>Useful words for daily life.</p><div class="eg">borrow, polite, deliver, habit</div></div>
+          <div class="level l4"><div class="n">Level 4</div><h3>Confident</h3><p>Words for study, work and opinions.</p><div class="eg">negotiate, evidence, efficient</div></div>
+          <div class="level l5"><div class="n">Level 5</div><h3>Advanced</h3><p>Words from newspapers and college books.</p><div class="eg">inevitable, mitigate, scrutinise</div></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="android">
+      <div class="wrap">
+        <div class="app">
+          <div>
+            <h2>Even better on your phone</h2>
+            <p>The Android app has everything the browser version has, and more:</p>
+            <ul>
+              <li>Works without internet</li>
+              <li>A daily reminder and a home-screen widget, so you keep your streak</li>
+              <li>Say the words out loud and hear how you did</li>
+              <li>Then use your new words in a chat with Ella, NavGurukul's speaking partner</li>
+            </ul>
+            <div class="ctas" style="margin:0">
+              <a class="btn play" href="https://play.google.com/store/apps/details?id=org.navgurukul.wordpower&amp;referrer=utm_source%3Dvocab.navgurukul.org%26utm_medium%3Dweb%26utm_campaign%3Dlanding" data-play="android_section" rel="noopener">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M5 3.5v17a1 1 0 0 0 1.5.86l14-8.5a1 1 0 0 0 0-1.72l-14-8.5A1 1 0 0 0 5 3.5z"/></svg>
+                <span><small>Get it on</small><b>Google Play</b></span>
+              </a>
+              <a class="alt" href="app.html" data-start="android_section">or keep learning here</a>
+            </div>
+          </div>
+          <img src="landing/art_speak.webp" alt="" loading="lazy" width="400" height="400">
+        </div>
+      </div>
+    </section>
+
+    <section class="white" id="computer">
+      <div class="wrap">
+        <h2>On a computer or a classroom screen</h2>
+        <p class="lead muted">Word Power also works on a laptop or a desktop computer, and on a screen at the front of a class.</p>
+        <div class="grid g2" style="margin-top:28px">
+          <div class="card">
+            <h3>In the browser</h3>
+            <p>Open Word Power in Chrome, Edge or Firefox. Nothing to install. Your progress is saved in that browser.</p>
+            <div class="ctas"><a class="btn btn-primary" href="app.html" data-start="computer_section"><span class="start-label">Start learning in the browser</span></a></div>
+          </div>
+          <div class="card">
+            <h3>Windows and Linux app</h3>
+            <p>Install it once, then it works without internet. Choose the .exe or .msi file for Windows, or the .deb file for Ubuntu and other Linux computers.</p>
+            <div class="ctas"><a class="btn btn-primary" href="https://github.com/navgurukul/word-power-desktop/releases/latest" data-desktop="computer_section" rel="noopener">Download for Windows or Linux</a></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>Word Power is made by <a href="https://www.navgurukul.org/">NavGurukul</a>, a non-profit.</span>
+      <a href="https://grammar.navgurukul.org/">Grammar Power</a>
+      <a href="privacy.html">Privacy</a>
+      <a class="sp" href="https://play.google.com/store/apps/details?id=org.navgurukul.wordpower&amp;referrer=utm_source%3Dvocab.navgurukul.org%26utm_medium%3Dweb%26utm_campaign%3Dlanding" data-play="footer" rel="noopener">Android app on Google Play</a>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      // Returning learners: the start buttons say "Continue learning".
+      if (/\breturning\b/.test(document.documentElement.className)) {
+        document.querySelectorAll('.start-label').forEach(function (s) { s.textContent = 'Continue learning'; });
+      }
+      // The sample word: its meaning in each language.
+      var m = document.getElementById('meaning');
+      document.querySelectorAll('.tabs button').forEach(function (b) {
+        b.addEventListener('click', function () {
+          document.querySelectorAll('.tabs button').forEach(function (o) { o.setAttribute('aria-pressed', o === b ? 'true' : 'false'); });
+          m.textContent = b.getAttribute('data-m');
+          gtag('event', 'landing_sample_language', { language: b.textContent });
+        });
+      });
+      // Stats for Ads: play_store_click when someone heads to the Play listing, start_web_click when they open the
+      // app in the browser. link_location says which button. Beacon, so the event survives leaving the page.
+      document.addEventListener('click', function (e) {
+        var a = e.target.closest && e.target.closest('a[data-play], a[data-start], a[data-desktop]');
+        if (!a) return;
+        if (a.hasAttribute('data-desktop')) {
+          gtag('event', 'desktop_download_click', { link_location: a.getAttribute('data-desktop'), transport_type: 'beacon' });
+          return;
+        }
+        var play = a.hasAttribute('data-play');
+        gtag('event', play ? 'play_store_click' : 'start_web_click', {
+          link_location: a.getAttribute(play ? 'data-play' : 'data-start'),
+          returning: /\breturning\b/.test(document.documentElement.className),
+          transport_type: 'beacon'
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
